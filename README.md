@@ -137,4 +137,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:11 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:12 UTC · Unsolved · Attempted · Solved · Need Review</sub>
