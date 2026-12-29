@@ -25,16 +25,16 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
-| [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
-| [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
-| [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
-| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
-| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
-| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
-| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
-| [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
-| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | `math` | PyPy 3-64 | [Folder](./math/1328A-Divisibility-Problem) |
+| [339A — Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | ✅ Solved | `greedy` | Python 3 | [Folder](./greedy/339A-Helpful-Maths) |
+| [2305A — Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/2305A-Quiet-Hour-Alarm) |
+| [2305E — No Trace](https://codeforces.com/contest/2305/problem/E) | 1400 | 🟡 Attempted | `combinatorics` | Python 3 | [Folder](./combinatorics/2305E-No-Trace) |
+| [281A — Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/281A-Word-Capitalization) |
+| [617A — Elephant](https://codeforces.com/contest/617/problem/A) | 800 | ✅ Solved | `math` | Python 3 | [Folder](./math/617A-Elephant) |
+| [160A — Twins](https://codeforces.com/contest/160/problem/A) | 900 | ✅ Solved | `greedy` | Python 3 | [Folder](./greedy/160A-Twins) |
+| [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | `math` | Python 3 | [Folder](./math/318A-Even-Odds) |
+| [133A — HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/133A-HQ9) |
+| [96A — Football](https://codeforces.com/contest/96/problem/A) | 900 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/96A-Football) |
+| [405A — Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | ✅ Solved | `greedy` | Python 3 | [Folder](./greedy/405A-Gravity-Flip) |
 
 ## ⭐ Favourite Questions
 
@@ -157,4 +157,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 21:05 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 21:06 UTC · Unsolved · Attempted · Solved · Need Review</sub>
