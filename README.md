@@ -2,24 +2,39 @@
 
 > Automated competitive programming archive for **Codeforces** — synced with **CF Vault**.
 
-- **Codeforces Profile:** Not set
+- **Codeforces Profile:** [Abhay_soni](https://codeforces.com/profile/Abhay_soni)
 - **Repository Contents:** Solution files in `solutions/`, structured metadata in [`index.json`](./index.json), and live progress tables below.
 
 ## 📊 Summary
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 0 | 0 | 0 | 0 | 0 | 0 | 0d |
+| 48 | 47 | 1 | 0 | 0 | 5 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 0 | 0 |
-| 1200 – 1599 | 0 | 0 |
+| 800 – 1199 | 47 | 47 |
+| 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
 | Unrated | 0 | 0 |
+
+## 🕒 Recent Activity
+
+| Problem | Rating | Status | Category | Language | Code |
+| --- | :---: | --- | --- | --- | :---: |
+| [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/977A-Wrong-Subtraction.py) |
+| [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
+| [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
+| [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
+| [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
+| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
+| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
+| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
+| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
+| [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
 
 ## ⭐ Favourite Questions
 
@@ -27,7 +42,119 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 
 ## 📂 Category-wise Questions
 
-_No questions tracked yet._
+| Category | Solved | Total |
+| --- | :---: | :---: |
+| `binary search` | 1 | 1 |
+| `brute force` | 7 | 7 |
+| `combinatorics` | 0 | 1 |
+| `greedy` | 9 | 9 |
+| `implementation` | 22 | 22 |
+| `math` | 5 | 5 |
+| `strings` | 3 | 3 |
+
+<details>
+<summary><strong>binary search</strong> — 1/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | — | `binary search` `math` `ternary search` | [Folder](./binary-search/1996A-Legs) |
+
+</details>
+
+<details>
+<summary><strong>brute force</strong> — 7/7 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [2305A — Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` | [Folder](./brute-force/2305A-Quiet-Hour-Alarm) |
+| [231A — Team](https://codeforces.com/contest/231/problem/A) | 800 | ✅ Solved | — | `brute force` `greedy` | [Folder](./brute-force/231A-Team) |
+| [236A — Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `strings` | [Folder](./brute-force/236A-Boy-or-Girl) |
+| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
+| [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
+| [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
+
+</details>
+
+<details>
+<summary><strong>combinatorics</strong> — 0/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [2305E — No Trace](https://codeforces.com/contest/2305/problem/E) | 1400 | 🟡 Attempted | — | `combinatorics` `data structures` `greedy` | [Folder](./combinatorics/2305E-No-Trace) |
+
+</details>
+
+<details>
+<summary><strong>greedy</strong> — 9/9 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [339A — Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | ✅ Solved | — | `greedy` `implementation` `sortings` | [Folder](./greedy/339A-Helpful-Maths) |
+| [50A — Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | ✅ Solved | — | `greedy` `math` | [Folder](./greedy/50A-Domino-piling) |
+| [149A — Business trip](https://codeforces.com/contest/149/problem/A) | 900 | ✅ Solved | — | `greedy` `implementation` `sortings` | [Folder](./greedy/149A-Business-trip) |
+| [160A — Twins](https://codeforces.com/contest/160/problem/A) | 900 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/160A-Twins) |
+| [337A — Puzzles](https://codeforces.com/contest/337/problem/A) | 900 | ✅ Solved | — | `greedy` | [Folder](./greedy/337A-Puzzles) |
+| [405A — Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | ✅ Solved | — | `greedy` `implementation` `sortings` | [Folder](./greedy/405A-Gravity-Flip) |
+| [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/1374C-Move-Brackets) |
+| [230A — Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/230A-Dragons) |
+| [58A — Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/58A-Chat-room) |
+
+</details>
+
+<details>
+<summary><strong>implementation</strong> — 22/22 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
+| [112A — Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/112A-Petya-and-Strings) |
+| [158A — Next Round](https://codeforces.com/contest/158/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/158A-Next-Round) |
+| [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/1669A-Division) |
+| [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/1807A-Plus-or-Minus) |
+| [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
+| [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | — | `implementation` `math` | [Folder](./implementation/200B-Drinks) |
+| [228A — Is your horseshoe on the other hoof?](https://codeforces.com/contest/228/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/228A-Is-your-horseshoe-on-the-other-hoof) |
+| [266A — Stones on the Table](https://codeforces.com/contest/266/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/266A-Stones-on-the-Table) |
+| [281A — Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/281A-Word-Capitalization) |
+| [282A — Bit++](https://codeforces.com/contest/282/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/282A-Bit) |
+| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/467A-George-and-Accommodation) |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/59A-Word) |
+| [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/791A-Bear-and-Big-Brother) |
+| [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/977A-Wrong-Subtraction.py) |
+| [133A — HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | ✅ Solved | — | `implementation` | [Folder](./implementation/133A-HQ9) |
+| [96A — Football](https://codeforces.com/contest/96/problem/A) | 900 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/96A-Football) |
+| [118A — String Task](https://codeforces.com/contest/118/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/118A-String-Task) |
+| [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
+| [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
+| [499B — Lecture](https://codeforces.com/contest/499/problem/B) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/499B-Lecture) |
+| [69A — Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | ✅ Solved | — | `implementation` `math` | [Folder](./implementation/69A-Young-Physicist) |
+
+</details>
+
+<details>
+<summary><strong>math</strong> — 5/5 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/1328A-Divisibility-Problem) |
+| [1335A — Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/1335A-Candies-and-Two-Sisters) |
+| [617A — Elephant](https://codeforces.com/contest/617/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/617A-Elephant) |
+| [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | — | `math` | [Folder](./math/318A-Even-Odds) |
+| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | [Folder](./math/1A-Theatre-Square) |
+
+</details>
+
+<details>
+<summary><strong>strings</strong> — 3/3 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | — | `strings` | [Folder](./strings/71A-Way-Too-Long-Words) |
+| [208A — Dubstep](https://codeforces.com/contest/208/problem/A) | 900 | ✅ Solved | — | `strings` | [Folder](./strings/208A-Dubstep) |
+| [43A — Football](https://codeforces.com/contest/43/problem/A) | 1000 | ✅ Solved | — | `strings` | [Folder](./strings/43A-Football) |
+
+</details>
 
 ---
-<sub>Last synced: 2026-12-29 21:00 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 21:03 UTC · Unsolved · Attempted · Solved · Need Review</sub>
