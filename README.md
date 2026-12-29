@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 49 | 48 | 1 | 0 | 0 | 6 | 7d |
+| 49 | 48 | 1 | 0 | 1 | 6 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -25,7 +25,6 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
@@ -35,10 +34,13 @@
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 | [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
+| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | `math` | PyPy 3-64 | [Folder](./math/1328A-Divisibility-Problem) |
 
 ## ⭐ Favourite Questions
 
-_Star any question on Codeforces or in CF Vault to pin it here._
+| Problem | Rating | Status | Tags | Code |
+| --- | :---: | --- | --- | :---: |
+| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
 ## 📂 Category-wise Questions
 
@@ -58,7 +60,7 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | — | `binary search` `math` `ternary search` | [Folder](./binary-search/1996A-Legs) |
-| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | — | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
+| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | ⭐ | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
 </details>
 
@@ -158,4 +160,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 21:08 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 21:09 UTC · Unsolved · Attempted · Solved · Need Review</sub>
