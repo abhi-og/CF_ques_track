@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T19:48:57.877Z",
+  "updatedAt": "2026-12-29T19:51:16.301Z",
   "stats": {
-    "total": 46,
-    "solved": 45,
+    "total": 47,
+    "solved": 46,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 0,
-    "currentStreak": 6,
-    "solvedToday": 0
+    "currentStreak": 7,
+    "solvedToday": 1
   },
   "problems": [
+    {
+      "key": "158A",
+      "contestId": "158",
+      "index": "A",
+      "isGym": false,
+      "title": "Next Round",
+      "url": "https://codeforces.com/contest/158/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "*special problem",
+      "customCategories": [],
+      "tags": [
+        "*special problem",
+        "implementation"
+      ],
+      "githubPath": "special-problem/158A-Next-Round",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-29T19:51:12.784Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404079417",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 156,
+        "memoryConsumedBytes": 102400,
+        "submissionUrl": "https://codeforces.com/contest/158/submission/404079417",
+        "submittedAt": "2026-12-29T19:51:12.779Z"
+      }
+    },
     {
       "key": "1996A",
       "contestId": "1996",
