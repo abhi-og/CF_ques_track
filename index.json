@@ -1,17 +1,567 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T21:06:48.936Z",
+  "updatedAt": "2026-12-29T21:08:24.373Z",
   "stats": {
-    "total": 48,
-    "solved": 47,
+    "total": 49,
+    "solved": 48,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 0,
     "currentStreak": 7,
-    "solvedToday": 5
+    "solvedToday": 6
   },
   "problems": [
+    {
+      "key": "706B",
+      "contestId": "706",
+      "index": "B",
+      "isGym": false,
+      "title": "Interesting drink",
+      "url": "https://codeforces.com/contest/706/problem/B",
+      "rating": 1100,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "binary search",
+      "customCategories": [],
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation"
+      ],
+      "githubPath": "solutions/binary-search/706B-Interesting-drink.py",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-29T21:08:22.536Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404082587",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 781,
+        "memoryConsumedBytes": 25702400,
+        "submissionUrl": "https://codeforces.com/contest/706/submission/404082587",
+        "submittedAt": "2026-12-29T21:08:22.532Z"
+      }
+    },
+    {
+      "key": "1996A",
+      "contestId": "1996",
+      "index": "A",
+      "isGym": false,
+      "title": "Legs",
+      "url": "https://codeforces.com/contest/1996/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "binary search",
+      "customCategories": [],
+      "tags": [
+        "binary search",
+        "math",
+        "ternary search"
+      ],
+      "githubPath": "binary-search/1996A-Legs",
+      "solvedDate": "2026-09-07",
+      "updatedAt": "2026-12-29T21:06:48.987Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "389713013",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1996/submission/389713013",
+        "submittedAt": "2026-09-07T06:24:45.000Z",
+        "timeConsumedMillis": 31,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1807A",
+      "contestId": "1807",
+      "index": "A",
+      "isGym": false,
+      "title": "Plus or Minus",
+      "url": "https://codeforces.com/contest/1807/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/1807A-Plus-or-Minus",
+      "solvedDate": "2026-09-09",
+      "updatedAt": "2026-12-29T21:06:48.984Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "390121480",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1807/submission/390121480",
+        "submittedAt": "2026-09-09T16:11:48.000Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1950A",
+      "contestId": "1950",
+      "index": "A",
+      "isGym": false,
+      "title": "Stair, Peak, or Neither?",
+      "url": "https://codeforces.com/contest/1950/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/1950A-Stair-Peak-or-Neither",
+      "solvedDate": "2026-10-17",
+      "updatedAt": "2026-12-29T21:06:48.981Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "394858457",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1950/submission/394858457",
+        "submittedAt": "2026-10-16T18:33:31.000Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1669A",
+      "contestId": "1669",
+      "index": "A",
+      "isGym": false,
+      "title": "Division?",
+      "url": "https://codeforces.com/contest/1669/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/1669A-Division",
+      "solvedDate": "2026-10-17",
+      "updatedAt": "2026-12-29T21:06:48.978Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "394859341",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1669/submission/394859341",
+        "submittedAt": "2026-10-16T18:42:57.000Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "4A",
+      "contestId": "4",
+      "index": "A",
+      "isGym": false,
+      "title": "Watermelon",
+      "url": "https://codeforces.com/contest/4/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "githubPath": "brute-force/4A-Watermelon",
+      "solvedDate": "2026-10-17",
+      "updatedAt": "2026-12-29T21:06:48.975Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "394862313",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/4/submission/394862313",
+        "submittedAt": "2026-10-16T19:17:06.000Z",
+        "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "71A",
+      "contestId": "71",
+      "index": "A",
+      "isGym": false,
+      "title": "Way Too Long Words",
+      "url": "https://codeforces.com/contest/71/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "strings",
+      "customCategories": [],
+      "tags": [
+        "strings"
+      ],
+      "githubPath": "strings/71A-Way-Too-Long-Words",
+      "solvedDate": "2026-11-22",
+      "updatedAt": "2026-12-29T21:06:48.972Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "399477604",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
+        "submittedAt": "2026-11-22T11:14:48.000Z",
+        "timeConsumedMillis": 93,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1030A",
+      "contestId": "1030",
+      "index": "A",
+      "isGym": false,
+      "title": "In Search of an Easy Problem",
+      "url": "https://codeforces.com/contest/1030/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/1030A-In-Search-of-an-Easy-Problem",
+      "solvedDate": "2026-12-04",
+      "updatedAt": "2026-12-29T21:06:48.969Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400822824",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1030/submission/400822824",
+        "submittedAt": "2026-12-04T11:00:32.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "467A",
+      "contestId": "467",
+      "index": "A",
+      "isGym": false,
+      "title": "George and Accommodation",
+      "url": "https://codeforces.com/contest/467/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/467A-George-and-Accommodation",
+      "solvedDate": "2026-12-04",
+      "updatedAt": "2026-12-29T21:06:48.966Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400825422",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/467/submission/400825422",
+        "submittedAt": "2026-12-04T11:29:11.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "200B",
+      "contestId": "200",
+      "index": "B",
+      "isGym": false,
+      "title": "Drinks",
+      "url": "https://codeforces.com/contest/200/problem/B",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "githubPath": "implementation/200B-Drinks",
+      "solvedDate": "2026-12-05",
+      "updatedAt": "2026-12-29T21:06:48.962Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400904213",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/200/submission/400904213",
+        "submittedAt": "2026-12-05T04:54:24.000Z",
+        "timeConsumedMillis": 156,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1328A",
+      "contestId": "1328",
+      "index": "A",
+      "isGym": false,
+      "title": "Divisibility Problem",
+      "url": "https://codeforces.com/contest/1328/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "math",
+      "customCategories": [],
+      "tags": [
+        "math"
+      ],
+      "githubPath": "math/1328A-Divisibility-Problem",
+      "solvedDate": "2026-12-05",
+      "updatedAt": "2026-12-29T21:06:48.959Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400906388",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 3686400,
+        "submissionUrl": "https://codeforces.com/contest/1328/submission/400906388",
+        "submittedAt": "2026-12-05T05:26:57.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1335A",
+      "contestId": "1335",
+      "index": "A",
+      "isGym": false,
+      "title": "Candies and Two Sisters",
+      "url": "https://codeforces.com/contest/1335/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "math",
+      "customCategories": [],
+      "tags": [
+        "math"
+      ],
+      "githubPath": "math/1335A-Candies-and-Two-Sisters",
+      "solvedDate": "2026-12-05",
+      "updatedAt": "2026-12-29T21:06:48.956Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400913855",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1335/submission/400913855",
+        "submittedAt": "2026-12-05T06:49:37.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "228A",
+      "contestId": "228",
+      "index": "A",
+      "isGym": false,
+      "title": "Is your horseshoe on the other hoof?",
+      "url": "https://codeforces.com/contest/228/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/228A-Is-your-horseshoe-on-the-other-hoof",
+      "solvedDate": "2026-12-05",
+      "updatedAt": "2026-12-29T21:06:48.953Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400916410",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/228/submission/400916410",
+        "submittedAt": "2026-12-05T07:14:43.000Z",
+        "timeConsumedMillis": 124,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "50A",
+      "contestId": "50",
+      "index": "A",
+      "isGym": false,
+      "title": "Domino piling",
+      "url": "https://codeforces.com/contest/50/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "greedy",
+      "customCategories": [],
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "githubPath": "greedy/50A-Domino-piling",
+      "solvedDate": "2026-12-05",
+      "updatedAt": "2026-12-29T21:06:48.950Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "400917597",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/50/submission/400917597",
+        "submittedAt": "2026-12-05T07:26:19.000Z",
+        "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "282A",
+      "contestId": "282",
+      "index": "A",
+      "isGym": false,
+      "title": "Bit++",
+      "url": "https://codeforces.com/contest/282/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/282A-Bit",
+      "solvedDate": "2026-12-24",
+      "updatedAt": "2026-12-29T21:06:48.947Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403411696",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/282/submission/403411696",
+        "submittedAt": "2026-12-24T05:51:49.000Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "112A",
+      "contestId": "112",
+      "index": "A",
+      "isGym": false,
+      "title": "Petya and Strings",
+      "url": "https://codeforces.com/contest/112/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "githubPath": "implementation/112A-Petya-and-Strings",
+      "solvedDate": "2026-12-24",
+      "updatedAt": "2026-12-29T21:06:48.944Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403413039",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/112/submission/403413039",
+        "submittedAt": "2026-12-24T06:14:57.000Z",
+        "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "236A",
+      "contestId": "236",
+      "index": "A",
+      "isGym": false,
+      "title": "Boy or Girl",
+      "url": "https://codeforces.com/contest/236/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "implementation",
+        "strings"
+      ],
+      "githubPath": "brute-force/236A-Boy-or-Girl",
+      "solvedDate": "2026-12-24",
+      "updatedAt": "2026-12-29T21:06:48.941Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403439307",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/236/submission/403439307",
+        "submittedAt": "2026-12-24T11:40:25.000Z",
+        "timeConsumedMillis": 156,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "266A",
+      "contestId": "266",
+      "index": "A",
+      "isGym": false,
+      "title": "Stones on the Table",
+      "url": "https://codeforces.com/contest/266/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/266A-Stones-on-the-Table",
+      "solvedDate": "2026-12-24",
+      "updatedAt": "2026-12-29T21:06:48.938Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403447809",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/266/submission/403447809",
+        "submittedAt": "2026-12-24T13:28:22.000Z",
+        "timeConsumedMillis": 124,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
     {
       "key": "339A",
       "contestId": "339",
@@ -968,524 +1518,6 @@
         "submissionUrl": "https://codeforces.com/contest/977/submission/404082438",
         "submittedAt": "2026-12-29T21:03:11.630Z",
         "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1996A",
-      "contestId": "1996",
-      "index": "A",
-      "isGym": false,
-      "title": "Legs",
-      "url": "https://codeforces.com/contest/1996/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "binary search",
-      "customCategories": [],
-      "tags": [
-        "binary search",
-        "math",
-        "ternary search"
-      ],
-      "githubPath": "binary-search/1996A-Legs",
-      "solvedDate": "2026-09-07",
-      "updatedAt": "2026-12-29T21:05:22.011Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "389713013",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1996/submission/389713013",
-        "submittedAt": "2026-09-07T06:24:45.000Z",
-        "timeConsumedMillis": 31,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1807A",
-      "contestId": "1807",
-      "index": "A",
-      "isGym": false,
-      "title": "Plus or Minus",
-      "url": "https://codeforces.com/contest/1807/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/1807A-Plus-or-Minus",
-      "solvedDate": "2026-09-09",
-      "updatedAt": "2026-12-29T21:05:22.008Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "390121480",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1807/submission/390121480",
-        "submittedAt": "2026-09-09T16:11:48.000Z",
-        "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1950A",
-      "contestId": "1950",
-      "index": "A",
-      "isGym": false,
-      "title": "Stair, Peak, or Neither?",
-      "url": "https://codeforces.com/contest/1950/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/1950A-Stair-Peak-or-Neither",
-      "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:05:22.004Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "394858457",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1950/submission/394858457",
-        "submittedAt": "2026-10-16T18:33:31.000Z",
-        "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1669A",
-      "contestId": "1669",
-      "index": "A",
-      "isGym": false,
-      "title": "Division?",
-      "url": "https://codeforces.com/contest/1669/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/1669A-Division",
-      "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:05:22.001Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "394859341",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1669/submission/394859341",
-        "submittedAt": "2026-10-16T18:42:57.000Z",
-        "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "4A",
-      "contestId": "4",
-      "index": "A",
-      "isGym": false,
-      "title": "Watermelon",
-      "url": "https://codeforces.com/contest/4/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "brute force",
-      "customCategories": [],
-      "tags": [
-        "brute force",
-        "math"
-      ],
-      "githubPath": "brute-force/4A-Watermelon",
-      "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:05:21.997Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "394862313",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/4/submission/394862313",
-        "submittedAt": "2026-10-16T19:17:06.000Z",
-        "timeConsumedMillis": 92,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "71A",
-      "contestId": "71",
-      "index": "A",
-      "isGym": false,
-      "title": "Way Too Long Words",
-      "url": "https://codeforces.com/contest/71/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "strings",
-      "customCategories": [],
-      "tags": [
-        "strings"
-      ],
-      "githubPath": "strings/71A-Way-Too-Long-Words",
-      "solvedDate": "2026-11-22",
-      "updatedAt": "2026-12-29T21:05:21.994Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "399477604",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
-        "submittedAt": "2026-11-22T11:14:48.000Z",
-        "timeConsumedMillis": 93,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1030A",
-      "contestId": "1030",
-      "index": "A",
-      "isGym": false,
-      "title": "In Search of an Easy Problem",
-      "url": "https://codeforces.com/contest/1030/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/1030A-In-Search-of-an-Easy-Problem",
-      "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:05:21.991Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400822824",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1030/submission/400822824",
-        "submittedAt": "2026-12-04T11:00:32.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "467A",
-      "contestId": "467",
-      "index": "A",
-      "isGym": false,
-      "title": "George and Accommodation",
-      "url": "https://codeforces.com/contest/467/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/467A-George-and-Accommodation",
-      "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:05:21.988Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400825422",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/467/submission/400825422",
-        "submittedAt": "2026-12-04T11:29:11.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "200B",
-      "contestId": "200",
-      "index": "B",
-      "isGym": false,
-      "title": "Drinks",
-      "url": "https://codeforces.com/contest/200/problem/B",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "githubPath": "implementation/200B-Drinks",
-      "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:05:21.985Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400904213",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/200/submission/400904213",
-        "submittedAt": "2026-12-05T04:54:24.000Z",
-        "timeConsumedMillis": 156,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1328A",
-      "contestId": "1328",
-      "index": "A",
-      "isGym": false,
-      "title": "Divisibility Problem",
-      "url": "https://codeforces.com/contest/1328/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "math",
-      "customCategories": [],
-      "tags": [
-        "math"
-      ],
-      "githubPath": "math/1328A-Divisibility-Problem",
-      "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:05:21.982Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400906388",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 3686400,
-        "submissionUrl": "https://codeforces.com/contest/1328/submission/400906388",
-        "submittedAt": "2026-12-05T05:26:57.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1335A",
-      "contestId": "1335",
-      "index": "A",
-      "isGym": false,
-      "title": "Candies and Two Sisters",
-      "url": "https://codeforces.com/contest/1335/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "math",
-      "customCategories": [],
-      "tags": [
-        "math"
-      ],
-      "githubPath": "math/1335A-Candies-and-Two-Sisters",
-      "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:05:21.979Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400913855",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1335/submission/400913855",
-        "submittedAt": "2026-12-05T06:49:37.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "228A",
-      "contestId": "228",
-      "index": "A",
-      "isGym": false,
-      "title": "Is your horseshoe on the other hoof?",
-      "url": "https://codeforces.com/contest/228/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/228A-Is-your-horseshoe-on-the-other-hoof",
-      "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:05:21.976Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400916410",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/228/submission/400916410",
-        "submittedAt": "2026-12-05T07:14:43.000Z",
-        "timeConsumedMillis": 124,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "50A",
-      "contestId": "50",
-      "index": "A",
-      "isGym": false,
-      "title": "Domino piling",
-      "url": "https://codeforces.com/contest/50/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "greedy",
-      "customCategories": [],
-      "tags": [
-        "greedy",
-        "math"
-      ],
-      "githubPath": "greedy/50A-Domino-piling",
-      "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:05:21.973Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "400917597",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/50/submission/400917597",
-        "submittedAt": "2026-12-05T07:26:19.000Z",
-        "timeConsumedMillis": 92,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "282A",
-      "contestId": "282",
-      "index": "A",
-      "isGym": false,
-      "title": "Bit++",
-      "url": "https://codeforces.com/contest/282/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/282A-Bit",
-      "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:05:21.970Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403411696",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/282/submission/403411696",
-        "submittedAt": "2026-12-24T05:51:49.000Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "112A",
-      "contestId": "112",
-      "index": "A",
-      "isGym": false,
-      "title": "Petya and Strings",
-      "url": "https://codeforces.com/contest/112/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation",
-        "strings"
-      ],
-      "githubPath": "implementation/112A-Petya-and-Strings",
-      "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:05:21.967Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403413039",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/112/submission/403413039",
-        "submittedAt": "2026-12-24T06:14:57.000Z",
-        "timeConsumedMillis": 92,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "236A",
-      "contestId": "236",
-      "index": "A",
-      "isGym": false,
-      "title": "Boy or Girl",
-      "url": "https://codeforces.com/contest/236/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "brute force",
-      "customCategories": [],
-      "tags": [
-        "brute force",
-        "implementation",
-        "strings"
-      ],
-      "githubPath": "brute-force/236A-Boy-or-Girl",
-      "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:05:21.964Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403439307",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/236/submission/403439307",
-        "submittedAt": "2026-12-24T11:40:25.000Z",
-        "timeConsumedMillis": 156,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "266A",
-      "contestId": "266",
-      "index": "A",
-      "isGym": false,
-      "title": "Stones on the Table",
-      "url": "https://codeforces.com/contest/266/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/266A-Stones-on-the-Table",
-      "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:05:21.961Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403447809",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/266/submission/403447809",
-        "submittedAt": "2026-12-24T13:28:22.000Z",
-        "timeConsumedMillis": 124,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
