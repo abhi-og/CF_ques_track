@@ -1,6 +1,6 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T19:54:40.005Z",
+  "updatedAt": "2026-12-29T20:04:08.465Z",
   "stats": {
     "total": 47,
     "solved": 46,
@@ -12,6 +12,38 @@
     "solvedToday": 1
   },
   "problems": [
+    {
+      "key": "546A",
+      "contestId": "546",
+      "index": "A",
+      "isGym": false,
+      "title": "Soldier and Bananas",
+      "url": "https://codeforces.com/contest/546/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
+      "githubPath": "solutions/brute-force/546A-Soldier-and-Bananas.py",
+      "solvedDate": "2026-12-25",
+      "updatedAt": "2026-12-29T20:04:06.433Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404080084",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 62,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/546/submission/404080084",
+        "submittedAt": "2026-12-29T20:04:06.429Z"
+      }
+    },
     {
       "key": "791A",
       "contestId": "791",
@@ -29,17 +61,17 @@
       ],
       "githubPath": "implementation/791A-Bear-and-Big-Brother",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T19:54:36.476Z",
+      "updatedAt": "2026-12-29T19:55:00.233Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079578",
-        "verdict": "In queue",
-        "verdictLabel": "In queue",
         "language": "Python 3",
-        "timeConsumedMillis": 0,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/791/submission/404079578",
-        "submittedAt": "2026-12-29T19:54:36.471Z"
+        "submittedAt": "2026-12-29T19:55:00.229Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
@@ -717,38 +749,6 @@
         "submissionUrl": "https://codeforces.com/contest/281/submission/403568018",
         "submittedAt": "2026-12-25T06:39:24.000Z",
         "timeConsumedMillis": 124,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "546A",
-      "contestId": "546",
-      "index": "A",
-      "isGym": false,
-      "title": "Soldier and Bananas",
-      "url": "https://codeforces.com/contest/546/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "brute force",
-      "customCategories": [],
-      "tags": [
-        "brute force",
-        "implementation",
-        "math"
-      ],
-      "githubPath": "brute-force/546A-Soldier-and-Bananas",
-      "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T19:37:44.450Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403590735",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/546/submission/403590735",
-        "submittedAt": "2026-12-25T11:17:32.000Z",
-        "timeConsumedMillis": 46,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
