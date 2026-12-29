@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 48 | 47 | 1 | 0 | 2 | 2 | 7d |
+| 48 | 47 | 1 | 0 | 0 | 2 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -25,8 +25,8 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/59A-Word.py) |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [158A — Next Round](https://codeforces.com/contest/158/problem/A) | 800 | ✅ Solved | `*special problem` | Python 3 | [Folder](./special-problem/158A-Next-Round) |
@@ -38,10 +38,7 @@
 
 ## ⭐ Favourite Questions
 
-| Problem | Rating | Status | Tags | Code |
-| --- | :---: | --- | --- | :---: |
-| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
-| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
+_Star any question on Codeforces or in CF Vault to pin it here._
 
 ## 📂 Category-wise Questions
 
@@ -83,7 +80,7 @@
 | [231A — Team](https://codeforces.com/contest/231/problem/A) | 800 | ✅ Solved | — | `brute force` `greedy` | [Folder](./brute-force/231A-Team) |
 | [236A — Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `strings` | [Folder](./brute-force/236A-Boy-or-Girl) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
-| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | ⭐ | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
@@ -131,7 +128,7 @@
 | [281A — Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/281A-Word-Capitalization) |
 | [282A — Bit++](https://codeforces.com/contest/282/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/282A-Bit) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/467A-George-and-Accommodation) |
-| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | ⭐ | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/977A-Wrong-Subtraction) |
 | [133A — HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | ✅ Solved | — | `implementation` | [Folder](./implementation/133A-HQ9) |
@@ -169,4 +166,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:22 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:23 UTC · Unsolved · Attempted · Solved · Need Review</sub>
