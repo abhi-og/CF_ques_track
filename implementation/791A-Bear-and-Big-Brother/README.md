@@ -13,9 +13,9 @@
 | Custom Categories | — |
 | Codeforces Tags | `implementation` |
 | Solved Date | 2026-12-25 |
-| Last Verdict | In queue |
+| Last Verdict | Accepted |
 | Language | Python 3 |
-| Execution | 0 ms / 0 KB |
+| Execution | 62 ms / 0 KB |
 | Submission | [#404079578](https://codeforces.com/contest/791/submission/404079578) |
 
 ## Notes & Approach
