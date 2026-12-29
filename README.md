@@ -34,7 +34,7 @@ _No favourite questions starred yet._
 | [231A — Team](https://codeforces.com/contest/231/problem/A) | 800 | ✅ Solved | — | `brute force` `greedy` | [Folder](./brute-force/231A-Team) |
 | [236A — Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `strings` | [Folder](./brute-force/236A-Boy-or-Girl) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
-| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
@@ -102,4 +102,4 @@ _No favourite questions starred yet._
 | [43A — Football](https://codeforces.com/contest/43/problem/A) | 1000 | ✅ Solved | — | `strings` | [Folder](./strings/43A-Football) |
 
 ---
-Last synced: 2026-12-29T19:54:42.261Z · Status legend: Unsolved, Attempted, Solved, Need Review
+Last synced: 2026-12-29T20:04:11.228Z · Status legend: Unsolved, Attempted, Solved, Need Review
