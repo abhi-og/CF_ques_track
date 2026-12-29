@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 47 | 46 | 1 | 0 | 0 | 1 | 7d |
+| 48 | 47 | 1 | 0 | 0 | 2 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 46 | 46 |
+| 800 – 1199 | 47 | 47 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/59A-Word.py) |
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
@@ -34,7 +35,6 @@
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
-| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -49,7 +49,7 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
 | `greedy` | 9 | 9 |
-| `implementation` | 20 | 20 |
+| `implementation` | 21 | 21 |
 | `math` | 5 | 5 |
 | `strings` | 3 | 3 |
 
@@ -113,7 +113,7 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 <details>
-<summary><strong>implementation</strong> — 20/20 solved</summary>
+<summary><strong>implementation</strong> — 21/21 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -128,6 +128,7 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 | [281A — Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/281A-Word-Capitalization) |
 | [282A — Bit++](https://codeforces.com/contest/282/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/282A-Bit) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/467A-George-and-Accommodation) |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/977A-Wrong-Subtraction) |
 | [133A — HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | ✅ Solved | — | `implementation` | [Folder](./implementation/133A-HQ9) |
@@ -165,4 +166,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:14 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:17 UTC · Unsolved · Attempted · Solved · Need Review</sub>
