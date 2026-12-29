@@ -1,12 +1,40 @@
 # Codeforces Questions Library
 
-Synced automatically by **CF Vault** · Codeforces: **[Abhay_soni](https://codeforces.com/profile/Abhay_soni)**
+> Automated competitive programming archive for **Codeforces** — synced with **CF Vault**.
 
-## Summary
+- **Codeforces Profile:** [Abhay_soni](https://codeforces.com/profile/Abhay_soni)
+- **Repository Contents:** Solution files in `solutions/`, structured metadata in [`index.json`](./index.json), and live progress tables below.
+
+## 📊 Summary
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 47 | 46 | 1 | 0 | 0 | 1 | 7d |
+
+## 🎯 Difficulty Breakdown
+
+| Rating Range | Solved | Total |
+| --- | :---: | :---: |
+| 800 – 1199 | 46 | 46 |
+| 1200 – 1599 | 0 | 1 |
+| 1600 – 1999 | 0 | 0 |
+| 2000+ | 0 | 0 |
+| Unrated | 0 | 0 |
+
+## 🕒 Recent Activity
+
+| Problem | Rating | Status | Category | Language | Code |
+| --- | :---: | --- | --- | --- | :---: |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
+| [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/791A-Bear-and-Big-Brother) |
+| [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
+| [158A — Next Round](https://codeforces.com/contest/158/problem/A) | 800 | ✅ Solved | `*special problem` | Python 3 | [Folder](./special-problem/158A-Next-Round) |
+| [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
+| [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
+| [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
+| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
+| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
+| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -137,4 +165,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:12 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:14 UTC · Unsolved · Attempted · Solved · Need Review</sub>
