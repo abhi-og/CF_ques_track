@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 48 | 47 | 1 | 0 | 0 | 2 | 7d |
+| 48 | 47 | 1 | 0 | 1 | 2 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -38,7 +38,9 @@
 
 ## ⭐ Favourite Questions
 
-_Star any question on Codeforces or in CF Vault to pin it here._
+| Problem | Rating | Status | Tags | Code |
+| --- | :---: | --- | --- | :---: |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
 
 ## 📂 Category-wise Questions
 
@@ -128,7 +130,7 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 | [281A — Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/281A-Word-Capitalization) |
 | [282A — Bit++](https://codeforces.com/contest/282/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/282A-Bit) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/467A-George-and-Accommodation) |
-| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | — | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | ⭐ | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | — | `implementation` | [Folder](./implementation/977A-Wrong-Subtraction) |
 | [133A — HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | ✅ Solved | — | `implementation` | [Folder](./implementation/133A-HQ9) |
@@ -166,4 +168,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:17 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:19 UTC · Unsolved · Attempted · Solved · Need Review</sub>
