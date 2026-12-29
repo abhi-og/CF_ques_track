@@ -1,6 +1,6 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T21:03:11.998Z",
+  "updatedAt": "2026-12-29T21:05:22.720Z",
   "stats": {
     "total": 48,
     "solved": 47,
@@ -12,36 +12,6 @@
     "solvedToday": 5
   },
   "problems": [
-    {
-      "key": "977A",
-      "contestId": "977",
-      "index": "A",
-      "isGym": false,
-      "title": "Wrong Subtraction",
-      "url": "https://codeforces.com/contest/977/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "solutions/implementation/977A-Wrong-Subtraction.py",
-      "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:03:11.633Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404082438",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
-        "language": "Python 3",
-        "timeConsumedMillis": 46,
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/977/submission/404082438",
-        "submittedAt": "2026-12-29T21:03:11.630Z"
-      }
-    },
     {
       "key": "1996A",
       "contestId": "1996",
@@ -61,7 +31,7 @@
       ],
       "githubPath": "binary-search/1996A-Legs",
       "solvedDate": "2026-09-07",
-      "updatedAt": "2026-12-29T21:01:20.282Z",
+      "updatedAt": "2026-12-29T21:05:22.011Z",
       "notes": "",
       "lastSubmission": {
         "id": "389713013",
@@ -91,7 +61,7 @@
       ],
       "githubPath": "implementation/1807A-Plus-or-Minus",
       "solvedDate": "2026-09-09",
-      "updatedAt": "2026-12-29T21:01:20.279Z",
+      "updatedAt": "2026-12-29T21:05:22.008Z",
       "notes": "",
       "lastSubmission": {
         "id": "390121480",
@@ -121,7 +91,7 @@
       ],
       "githubPath": "implementation/1950A-Stair-Peak-or-Neither",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:01:20.276Z",
+      "updatedAt": "2026-12-29T21:05:22.004Z",
       "notes": "",
       "lastSubmission": {
         "id": "394858457",
@@ -151,7 +121,7 @@
       ],
       "githubPath": "implementation/1669A-Division",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:01:20.273Z",
+      "updatedAt": "2026-12-29T21:05:22.001Z",
       "notes": "",
       "lastSubmission": {
         "id": "394859341",
@@ -182,7 +152,7 @@
       ],
       "githubPath": "brute-force/4A-Watermelon",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:01:20.270Z",
+      "updatedAt": "2026-12-29T21:05:21.997Z",
       "notes": "",
       "lastSubmission": {
         "id": "394862313",
@@ -212,7 +182,7 @@
       ],
       "githubPath": "strings/71A-Way-Too-Long-Words",
       "solvedDate": "2026-11-22",
-      "updatedAt": "2026-12-29T21:01:20.267Z",
+      "updatedAt": "2026-12-29T21:05:21.994Z",
       "notes": "",
       "lastSubmission": {
         "id": "399477604",
@@ -242,7 +212,7 @@
       ],
       "githubPath": "implementation/1030A-In-Search-of-an-Easy-Problem",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:01:20.264Z",
+      "updatedAt": "2026-12-29T21:05:21.991Z",
       "notes": "",
       "lastSubmission": {
         "id": "400822824",
@@ -272,7 +242,7 @@
       ],
       "githubPath": "implementation/467A-George-and-Accommodation",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:01:20.261Z",
+      "updatedAt": "2026-12-29T21:05:21.988Z",
       "notes": "",
       "lastSubmission": {
         "id": "400825422",
@@ -303,7 +273,7 @@
       ],
       "githubPath": "implementation/200B-Drinks",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:01:20.258Z",
+      "updatedAt": "2026-12-29T21:05:21.985Z",
       "notes": "",
       "lastSubmission": {
         "id": "400904213",
@@ -333,7 +303,7 @@
       ],
       "githubPath": "math/1328A-Divisibility-Problem",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:01:20.255Z",
+      "updatedAt": "2026-12-29T21:05:21.982Z",
       "notes": "",
       "lastSubmission": {
         "id": "400906388",
@@ -363,7 +333,7 @@
       ],
       "githubPath": "math/1335A-Candies-and-Two-Sisters",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:01:20.252Z",
+      "updatedAt": "2026-12-29T21:05:21.979Z",
       "notes": "",
       "lastSubmission": {
         "id": "400913855",
@@ -393,7 +363,7 @@
       ],
       "githubPath": "implementation/228A-Is-your-horseshoe-on-the-other-hoof",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:01:20.249Z",
+      "updatedAt": "2026-12-29T21:05:21.976Z",
       "notes": "",
       "lastSubmission": {
         "id": "400916410",
@@ -424,7 +394,7 @@
       ],
       "githubPath": "greedy/50A-Domino-piling",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:01:20.246Z",
+      "updatedAt": "2026-12-29T21:05:21.973Z",
       "notes": "",
       "lastSubmission": {
         "id": "400917597",
@@ -454,7 +424,7 @@
       ],
       "githubPath": "implementation/282A-Bit",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.243Z",
+      "updatedAt": "2026-12-29T21:05:21.970Z",
       "notes": "",
       "lastSubmission": {
         "id": "403411696",
@@ -485,7 +455,7 @@
       ],
       "githubPath": "implementation/112A-Petya-and-Strings",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.240Z",
+      "updatedAt": "2026-12-29T21:05:21.967Z",
       "notes": "",
       "lastSubmission": {
         "id": "403413039",
@@ -517,7 +487,7 @@
       ],
       "githubPath": "brute-force/236A-Boy-or-Girl",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.237Z",
+      "updatedAt": "2026-12-29T21:05:21.964Z",
       "notes": "",
       "lastSubmission": {
         "id": "403439307",
@@ -547,7 +517,7 @@
       ],
       "githubPath": "implementation/266A-Stones-on-the-Table",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.234Z",
+      "updatedAt": "2026-12-29T21:05:21.961Z",
       "notes": "",
       "lastSubmission": {
         "id": "403447809",
@@ -580,7 +550,7 @@
       ],
       "githubPath": "greedy/339A-Helpful-Maths",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.231Z",
+      "updatedAt": "2026-12-29T21:05:21.958Z",
       "notes": "",
       "lastSubmission": {
         "id": "403451449",
@@ -611,7 +581,7 @@
       ],
       "githubPath": "brute-force/2305A-Quiet-Hour-Alarm",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:01:20.228Z",
+      "updatedAt": "2026-12-29T21:05:21.955Z",
       "notes": "",
       "lastSubmission": {
         "id": "403477456",
@@ -646,7 +616,7 @@
       ],
       "githubPath": "combinatorics/2305E-No-Trace",
       "solvedDate": "",
-      "updatedAt": "2026-12-29T21:01:20.225Z",
+      "updatedAt": "2026-12-29T21:05:21.952Z",
       "notes": "",
       "lastSubmission": {
         "id": "403502763",
@@ -677,7 +647,7 @@
       ],
       "githubPath": "implementation/281A-Word-Capitalization",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:01:20.222Z",
+      "updatedAt": "2026-12-29T21:05:21.949Z",
       "notes": "",
       "lastSubmission": {
         "id": "403568018",
@@ -707,7 +677,7 @@
       ],
       "githubPath": "math/617A-Elephant",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:01:20.219Z",
+      "updatedAt": "2026-12-29T21:05:21.946Z",
       "notes": "",
       "lastSubmission": {
         "id": "403594217",
@@ -738,7 +708,7 @@
       ],
       "githubPath": "greedy/160A-Twins",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:01:20.213Z",
+      "updatedAt": "2026-12-29T21:05:21.943Z",
       "notes": "",
       "lastSubmission": {
         "id": "403657511",
@@ -768,7 +738,7 @@
       ],
       "githubPath": "math/318A-Even-Odds",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:01:20.210Z",
+      "updatedAt": "2026-12-29T21:05:21.940Z",
       "notes": "",
       "lastSubmission": {
         "id": "403667000",
@@ -798,7 +768,7 @@
       ],
       "githubPath": "implementation/133A-HQ9",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:01:20.207Z",
+      "updatedAt": "2026-12-29T21:05:21.937Z",
       "notes": "",
       "lastSubmission": {
         "id": "403669981",
@@ -829,7 +799,7 @@
       ],
       "githubPath": "implementation/96A-Football",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:01:20.204Z",
+      "updatedAt": "2026-12-29T21:05:21.933Z",
       "notes": "",
       "lastSubmission": {
         "id": "403671876",
@@ -861,7 +831,7 @@
       ],
       "githubPath": "greedy/405A-Gravity-Flip",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:01:20.201Z",
+      "updatedAt": "2026-12-29T21:05:21.930Z",
       "notes": "",
       "lastSubmission": {
         "id": "403773725",
@@ -891,7 +861,7 @@
       ],
       "githubPath": "strings/208A-Dubstep",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:01:20.198Z",
+      "updatedAt": "2026-12-29T21:05:21.927Z",
       "notes": "",
       "lastSubmission": {
         "id": "403781901",
@@ -922,7 +892,7 @@
       ],
       "githubPath": "greedy/58A-Chat-room",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:01:20.195Z",
+      "updatedAt": "2026-12-29T21:05:21.924Z",
       "notes": "",
       "lastSubmission": {
         "id": "403783641",
@@ -952,7 +922,7 @@
       ],
       "githubPath": "math/1A-Theatre-Square",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:01:20.192Z",
+      "updatedAt": "2026-12-29T21:05:21.921Z",
       "notes": "",
       "lastSubmission": {
         "id": "403785404",
@@ -983,7 +953,7 @@
       ],
       "githubPath": "implementation/131A-cAPS-lOCK",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:01:20.189Z",
+      "updatedAt": "2026-12-29T21:05:21.917Z",
       "notes": "",
       "lastSubmission": {
         "id": "403786668",
@@ -1013,7 +983,7 @@
       ],
       "githubPath": "greedy/337A-Puzzles",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:01:20.186Z",
+      "updatedAt": "2026-12-29T21:05:21.914Z",
       "notes": "",
       "lastSubmission": {
         "id": "403872647",
@@ -1045,7 +1015,7 @@
       ],
       "githubPath": "greedy/149A-Business-trip",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:01:20.183Z",
+      "updatedAt": "2026-12-29T21:05:21.911Z",
       "notes": "",
       "lastSubmission": {
         "id": "403874277",
@@ -1075,7 +1045,7 @@
       ],
       "githubPath": "strings/43A-Football",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:01:20.180Z",
+      "updatedAt": "2026-12-29T21:05:21.908Z",
       "notes": "",
       "lastSubmission": {
         "id": "403885806",
@@ -1106,7 +1076,7 @@
       ],
       "githubPath": "brute-force/122A-Lucky-Division",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:01:20.177Z",
+      "updatedAt": "2026-12-29T21:05:21.905Z",
       "notes": "",
       "lastSubmission": {
         "id": "403886849",
@@ -1137,7 +1107,7 @@
       ],
       "githubPath": "implementation/69A-Young-Physicist",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:01:20.173Z",
+      "updatedAt": "2026-12-29T21:05:21.902Z",
       "notes": "",
       "lastSubmission": {
         "id": "403888102",
@@ -1168,7 +1138,7 @@
       ],
       "githubPath": "implementation/118A-String-Task",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.170Z",
+      "updatedAt": "2026-12-29T21:05:21.898Z",
       "notes": "",
       "lastSubmission": {
         "id": "403970071",
@@ -1199,7 +1169,7 @@
       ],
       "githubPath": "implementation/499B-Lecture",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.167Z",
+      "updatedAt": "2026-12-29T21:05:21.895Z",
       "notes": "",
       "lastSubmission": {
         "id": "403976426",
@@ -1230,7 +1200,7 @@
       ],
       "githubPath": "greedy/230A-Dragons",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.164Z",
+      "updatedAt": "2026-12-29T21:05:21.892Z",
       "notes": "",
       "lastSubmission": {
         "id": "403979395",
@@ -1261,7 +1231,7 @@
       ],
       "githubPath": "brute-force/479A-Expression",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.161Z",
+      "updatedAt": "2026-12-29T21:05:21.888Z",
       "notes": "",
       "lastSubmission": {
         "id": "403984656",
@@ -1291,7 +1261,7 @@
       ],
       "githubPath": "implementation/339B-Xenia-and-Ringroad",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.158Z",
+      "updatedAt": "2026-12-29T21:05:21.885Z",
       "notes": "",
       "lastSubmission": {
         "id": "403985925",
@@ -1322,7 +1292,7 @@
       ],
       "githubPath": "greedy/1374C-Move-Brackets",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:01:20.155Z",
+      "updatedAt": "2026-12-29T21:05:21.882Z",
       "notes": "",
       "lastSubmission": {
         "id": "403986852",
@@ -1353,7 +1323,7 @@
       ],
       "githubPath": "brute-force/231A-Team",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:01:20.151Z",
+      "updatedAt": "2026-12-29T21:05:21.878Z",
       "notes": "",
       "lastSubmission": {
         "id": "404078183",
@@ -1384,7 +1354,7 @@
       ],
       "githubPath": "implementation/158A-Next-Round",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:01:20.147Z",
+      "updatedAt": "2026-12-29T21:05:21.874Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079417",
@@ -1414,7 +1384,7 @@
       ],
       "githubPath": "implementation/791A-Bear-and-Big-Brother",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:01:20.143Z",
+      "updatedAt": "2026-12-29T21:05:21.870Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079578",
@@ -1446,7 +1416,7 @@
       ],
       "githubPath": "brute-force/546A-Soldier-and-Bananas",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:01:20.139Z",
+      "updatedAt": "2026-12-29T21:05:21.866Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080084",
@@ -1477,7 +1447,7 @@
       ],
       "githubPath": "implementation/59A-Word",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:01:20.134Z",
+      "updatedAt": "2026-12-29T21:05:21.862Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080698",
@@ -1486,6 +1456,36 @@
         "submissionUrl": "https://codeforces.com/contest/59/submission/404080698",
         "submittedAt": "2026-12-29T20:17:34.000Z",
         "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "977A",
+      "contestId": "977",
+      "index": "A",
+      "isGym": false,
+      "title": "Wrong Subtraction",
+      "url": "https://codeforces.com/contest/977/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "solutions/implementation/977A-Wrong-Subtraction.py",
+      "solvedDate": "2026-12-25",
+      "updatedAt": "2026-12-29T21:05:21.857Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404082438",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/977/submission/404082438",
+        "submittedAt": "2026-12-29T21:03:11.630Z",
+        "timeConsumedMillis": 46,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
