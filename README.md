@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 48 | 47 | 1 | 0 | 1 | 2 | 7d |
+| 48 | 47 | 1 | 0 | 2 | 2 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -25,8 +25,8 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/59A-Word.py) |
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
+| [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/59A-Word.py) |
 | [791A — Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/791A-Bear-and-Big-Brother) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [158A — Next Round](https://codeforces.com/contest/158/problem/A) | 800 | ✅ Solved | `*special problem` | Python 3 | [Folder](./special-problem/158A-Next-Round) |
@@ -40,6 +40,7 @@
 
 | Problem | Rating | Status | Tags | Code |
 | --- | :---: | --- | --- | :---: |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [59A — Word](https://codeforces.com/contest/59/problem/A) | 800 | ✅ Solved | `implementation` `strings` | [Code](./solutions/implementation/59A-Word.py) |
 
 ## 📂 Category-wise Questions
@@ -82,7 +83,7 @@
 | [231A — Team](https://codeforces.com/contest/231/problem/A) | 800 | ✅ Solved | — | `brute force` `greedy` | [Folder](./brute-force/231A-Team) |
 | [236A — Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `strings` | [Folder](./brute-force/236A-Boy-or-Girl) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
-| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
+| [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | ⭐ | `brute force` `implementation` `math` | [Code](./solutions/brute-force/546A-Soldier-and-Bananas.py) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
@@ -168,4 +169,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 20:19 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 20:20 UTC · Unsolved · Attempted · Solved · Need Review</sub>
