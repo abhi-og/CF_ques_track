@@ -6,13 +6,19 @@
 
 | Total Tracked | Solved | Attempted | Need Review | Favourites | Solved Today | Current Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 46 | 45 | 1 | 0 | 0 | 0 | 6 day(s) |
+| 47 | 46 | 1 | 0 | 0 | 1 | 7 day(s) |
 
 ## ⭐ Favourite Questions
 
 _No favourite questions starred yet._
 
 ## 📂 Category-wise Questions
+
+### *special problem (1/1 solved)
+
+| Problem | Rating | Status | Fav | Tags | Repo |
+| --- | :---: | --- | :---: | --- | --- |
+| [158A — Next Round](https://codeforces.com/contest/158/problem/A) | 800 | ✅ Solved | — | `*special problem` `implementation` | [Folder](./special-problem/158A-Next-Round) |
 
 ### binary search (1/1 solved)
 
@@ -96,4 +102,4 @@ _No favourite questions starred yet._
 | [43A — Football](https://codeforces.com/contest/43/problem/A) | 1000 | ✅ Solved | — | `strings` | [Folder](./strings/43A-Football) |
 
 ---
-Last synced: 2026-12-29T19:49:00.314Z · Status legend: Unsolved, Attempted, Solved, Need Review
+Last synced: 2026-12-29T19:51:19.067Z · Status legend: Unsolved, Attempted, Solved, Need Review
