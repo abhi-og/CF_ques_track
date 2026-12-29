@@ -25,7 +25,6 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [977A — Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/977A-Wrong-Subtraction.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
@@ -35,6 +34,7 @@
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 | [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
+| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | `math` | PyPy 3-64 | [Folder](./math/1328A-Divisibility-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -157,4 +157,4 @@ _Star any question on Codeforces or in CF Vault to pin it here._
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 21:03 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-29 21:05 UTC · Unsolved · Attempted · Solved · Need Review</sub>
