@@ -1,6 +1,6 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T19:51:16.301Z",
+  "updatedAt": "2026-12-29T19:54:40.005Z",
   "stats": {
     "total": 47,
     "solved": 46,
@@ -13,34 +13,33 @@
   },
   "problems": [
     {
-      "key": "158A",
-      "contestId": "158",
+      "key": "791A",
+      "contestId": "791",
       "index": "A",
       "isGym": false,
-      "title": "Next Round",
-      "url": "https://codeforces.com/contest/158/problem/A",
+      "title": "Bear and Big Brother",
+      "url": "https://codeforces.com/contest/791/problem/A",
       "rating": 800,
       "status": "solved",
       "favorite": false,
-      "primaryCategory": "*special problem",
+      "primaryCategory": "implementation",
       "customCategories": [],
       "tags": [
-        "*special problem",
         "implementation"
       ],
-      "githubPath": "special-problem/158A-Next-Round",
-      "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T19:51:12.784Z",
+      "githubPath": "implementation/791A-Bear-and-Big-Brother",
+      "solvedDate": "2026-12-25",
+      "updatedAt": "2026-12-29T19:54:36.476Z",
       "notes": "",
       "lastSubmission": {
-        "id": "404079417",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
+        "id": "404079578",
+        "verdict": "In queue",
+        "verdictLabel": "In queue",
         "language": "Python 3",
-        "timeConsumedMillis": 156,
-        "memoryConsumedBytes": 102400,
-        "submissionUrl": "https://codeforces.com/contest/158/submission/404079417",
-        "submittedAt": "2026-12-29T19:51:12.779Z"
+        "timeConsumedMillis": 0,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/791/submission/404079578",
+        "submittedAt": "2026-12-29T19:54:36.471Z"
       }
     },
     {
@@ -62,7 +61,7 @@
       ],
       "githubPath": "binary-search/1996A-Legs",
       "solvedDate": "2026-09-07",
-      "updatedAt": "2026-12-29T19:37:44.514Z",
+      "updatedAt": "2026-12-29T19:51:53.481Z",
       "notes": "",
       "lastSubmission": {
         "id": "389713013",
@@ -71,6 +70,37 @@
         "submissionUrl": "https://codeforces.com/contest/1996/submission/389713013",
         "submittedAt": "2026-09-07T06:24:45.000Z",
         "timeConsumedMillis": 31,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "158A",
+      "contestId": "158",
+      "index": "A",
+      "isGym": false,
+      "title": "Next Round",
+      "url": "https://codeforces.com/contest/158/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "*special problem",
+      "customCategories": [],
+      "tags": [
+        "*special problem",
+        "implementation"
+      ],
+      "githubPath": "special-problem/158A-Next-Round",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-29T19:51:20.701Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404079417",
+        "language": "Python 3",
+        "memoryConsumedBytes": 102400,
+        "submissionUrl": "https://codeforces.com/contest/158/submission/404079417",
+        "submittedAt": "2026-12-29T19:51:17.678Z",
+        "timeConsumedMillis": 156,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
@@ -687,36 +717,6 @@
         "submissionUrl": "https://codeforces.com/contest/281/submission/403568018",
         "submittedAt": "2026-12-25T06:39:24.000Z",
         "timeConsumedMillis": 124,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "791A",
-      "contestId": "791",
-      "index": "A",
-      "isGym": false,
-      "title": "Bear and Big Brother",
-      "url": "https://codeforces.com/contest/791/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "implementation/791A-Bear-and-Big-Brother",
-      "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T19:37:44.453Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403588633",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/791/submission/403588633",
-        "submittedAt": "2026-12-25T10:52:41.000Z",
-        "timeConsumedMillis": 78,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
