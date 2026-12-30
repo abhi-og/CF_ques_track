@@ -1,6 +1,6 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-30T09:42:52.559Z",
+  "updatedAt": "2026-12-30T09:46:42.147Z",
   "stats": {
     "total": 51,
     "solved": 50,
@@ -12,129 +12,6 @@
     "solvedToday": 8
   },
   "problems": [
-    {
-      "key": "500A",
-      "contestId": "500",
-      "index": "A",
-      "isGym": false,
-      "title": "New Year Transportation",
-      "url": "https://codeforces.com/contest/500/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "dfs and similar",
-      "customCategories": [],
-      "tags": [
-        "dfs and similar",
-        "graphs",
-        "implementation"
-      ],
-      "githubPath": "solutions/dfs-and-similar/500A-New-Year-Transportation.py",
-      "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-30T09:42:50.746Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404115806",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
-        "language": "Python 3",
-        "timeConsumedMillis": 62,
-        "memoryConsumedBytes": 3379200,
-        "submissionUrl": "https://codeforces.com/contest/500/submission/404115806",
-        "submittedAt": "2026-12-30T09:42:50.741Z"
-      }
-    },
-    {
-      "key": "379A",
-      "contestId": "379",
-      "index": "A",
-      "isGym": false,
-      "title": "New Year Candles",
-      "url": "https://codeforces.com/contest/379/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "implementation",
-      "customCategories": [],
-      "tags": [
-        "implementation"
-      ],
-      "githubPath": "solutions/implementation/379A-New-Year-Candles.py",
-      "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-30T07:02:58.571Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404104294",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/379/submission/404104294",
-        "submittedAt": "2026-12-30T07:02:51.873Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "71A",
-      "contestId": "71",
-      "index": "A",
-      "isGym": false,
-      "title": "Way Too Long Words",
-      "url": "https://codeforces.com/contest/71/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "strings",
-      "customCategories": [],
-      "tags": [
-        "strings"
-      ],
-      "githubPath": "strings/71A-Way-Too-Long-Words",
-      "solvedDate": "2026-11-22",
-      "updatedAt": "2026-12-30T05:21:52.108Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "399477604",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
-        "submittedAt": "2026-11-22T11:14:48.000Z",
-        "timeConsumedMillis": 93,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1374C",
-      "contestId": "1374",
-      "index": "C",
-      "isGym": false,
-      "title": "Move Brackets",
-      "url": "https://codeforces.com/contest/1374/problem/C",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "greedy",
-      "customCategories": [],
-      "tags": [
-        "greedy",
-        "strings"
-      ],
-      "githubPath": "greedy/1374C-Move-Brackets",
-      "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-30T05:04:32.502Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403986852",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1374/submission/403986852",
-        "submittedAt": "2026-12-29T11:48:05.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
     {
       "key": "1996A",
       "contestId": "1996",
@@ -154,7 +31,7 @@
       ],
       "githubPath": "binary-search/1996A-Legs",
       "solvedDate": "2026-09-07",
-      "updatedAt": "2026-12-29T21:09:42.010Z",
+      "updatedAt": "2026-12-30T09:46:41.313Z",
       "notes": "",
       "lastSubmission": {
         "id": "389713013",
@@ -184,7 +61,7 @@
       ],
       "githubPath": "implementation/1807A-Plus-or-Minus",
       "solvedDate": "2026-09-09",
-      "updatedAt": "2026-12-29T21:09:42.007Z",
+      "updatedAt": "2026-12-30T09:46:41.309Z",
       "notes": "",
       "lastSubmission": {
         "id": "390121480",
@@ -214,7 +91,7 @@
       ],
       "githubPath": "implementation/1950A-Stair-Peak-or-Neither",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:09:42.004Z",
+      "updatedAt": "2026-12-30T09:46:41.306Z",
       "notes": "",
       "lastSubmission": {
         "id": "394858457",
@@ -244,7 +121,7 @@
       ],
       "githubPath": "implementation/1669A-Division",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:09:42.001Z",
+      "updatedAt": "2026-12-30T09:46:41.303Z",
       "notes": "",
       "lastSubmission": {
         "id": "394859341",
@@ -275,7 +152,7 @@
       ],
       "githubPath": "brute-force/4A-Watermelon",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-29T21:09:41.998Z",
+      "updatedAt": "2026-12-30T09:46:41.299Z",
       "notes": "",
       "lastSubmission": {
         "id": "394862313",
@@ -284,6 +161,36 @@
         "submissionUrl": "https://codeforces.com/contest/4/submission/394862313",
         "submittedAt": "2026-10-16T19:17:06.000Z",
         "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "71A",
+      "contestId": "71",
+      "index": "A",
+      "isGym": false,
+      "title": "Way Too Long Words",
+      "url": "https://codeforces.com/contest/71/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "strings",
+      "customCategories": [],
+      "tags": [
+        "strings"
+      ],
+      "githubPath": "strings/71A-Way-Too-Long-Words",
+      "solvedDate": "2026-11-22",
+      "updatedAt": "2026-12-30T09:46:41.296Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "399477604",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
+        "submittedAt": "2026-11-22T11:14:48.000Z",
+        "timeConsumedMillis": 93,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
@@ -305,7 +212,7 @@
       ],
       "githubPath": "implementation/1030A-In-Search-of-an-Easy-Problem",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:09:41.991Z",
+      "updatedAt": "2026-12-30T09:46:41.293Z",
       "notes": "",
       "lastSubmission": {
         "id": "400822824",
@@ -335,7 +242,7 @@
       ],
       "githubPath": "implementation/467A-George-and-Accommodation",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-29T21:09:41.988Z",
+      "updatedAt": "2026-12-30T09:46:41.289Z",
       "notes": "",
       "lastSubmission": {
         "id": "400825422",
@@ -366,7 +273,7 @@
       ],
       "githubPath": "implementation/200B-Drinks",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:09:41.984Z",
+      "updatedAt": "2026-12-30T09:46:41.286Z",
       "notes": "",
       "lastSubmission": {
         "id": "400904213",
@@ -396,7 +303,7 @@
       ],
       "githubPath": "math/1328A-Divisibility-Problem",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:09:41.981Z",
+      "updatedAt": "2026-12-30T09:46:41.283Z",
       "notes": "",
       "lastSubmission": {
         "id": "400906388",
@@ -426,7 +333,7 @@
       ],
       "githubPath": "math/1335A-Candies-and-Two-Sisters",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:09:41.978Z",
+      "updatedAt": "2026-12-30T09:46:41.279Z",
       "notes": "",
       "lastSubmission": {
         "id": "400913855",
@@ -456,7 +363,7 @@
       ],
       "githubPath": "implementation/228A-Is-your-horseshoe-on-the-other-hoof",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:09:41.975Z",
+      "updatedAt": "2026-12-30T09:46:41.276Z",
       "notes": "",
       "lastSubmission": {
         "id": "400916410",
@@ -487,7 +394,7 @@
       ],
       "githubPath": "greedy/50A-Domino-piling",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-29T21:09:41.971Z",
+      "updatedAt": "2026-12-30T09:46:41.272Z",
       "notes": "",
       "lastSubmission": {
         "id": "400917597",
@@ -517,7 +424,7 @@
       ],
       "githubPath": "implementation/282A-Bit",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.968Z",
+      "updatedAt": "2026-12-30T09:46:41.269Z",
       "notes": "",
       "lastSubmission": {
         "id": "403411696",
@@ -548,7 +455,7 @@
       ],
       "githubPath": "implementation/112A-Petya-and-Strings",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.965Z",
+      "updatedAt": "2026-12-30T09:46:41.266Z",
       "notes": "",
       "lastSubmission": {
         "id": "403413039",
@@ -580,7 +487,7 @@
       ],
       "githubPath": "brute-force/236A-Boy-or-Girl",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.962Z",
+      "updatedAt": "2026-12-30T09:46:41.262Z",
       "notes": "",
       "lastSubmission": {
         "id": "403439307",
@@ -610,7 +517,7 @@
       ],
       "githubPath": "implementation/266A-Stones-on-the-Table",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.959Z",
+      "updatedAt": "2026-12-30T09:46:41.259Z",
       "notes": "",
       "lastSubmission": {
         "id": "403447809",
@@ -643,7 +550,7 @@
       ],
       "githubPath": "greedy/339A-Helpful-Maths",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.956Z",
+      "updatedAt": "2026-12-30T09:46:41.256Z",
       "notes": "",
       "lastSubmission": {
         "id": "403451449",
@@ -674,7 +581,7 @@
       ],
       "githubPath": "brute-force/2305A-Quiet-Hour-Alarm",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-29T21:09:41.952Z",
+      "updatedAt": "2026-12-30T09:46:41.252Z",
       "notes": "",
       "lastSubmission": {
         "id": "403477456",
@@ -709,7 +616,7 @@
       ],
       "githubPath": "combinatorics/2305E-No-Trace",
       "solvedDate": "",
-      "updatedAt": "2026-12-29T21:09:41.949Z",
+      "updatedAt": "2026-12-30T09:46:41.249Z",
       "notes": "",
       "lastSubmission": {
         "id": "403502763",
@@ -740,7 +647,7 @@
       ],
       "githubPath": "implementation/281A-Word-Capitalization",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:09:41.946Z",
+      "updatedAt": "2026-12-30T09:46:41.246Z",
       "notes": "",
       "lastSubmission": {
         "id": "403568018",
@@ -770,7 +677,7 @@
       ],
       "githubPath": "math/617A-Elephant",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:09:41.943Z",
+      "updatedAt": "2026-12-30T09:46:41.242Z",
       "notes": "",
       "lastSubmission": {
         "id": "403594217",
@@ -801,7 +708,7 @@
       ],
       "githubPath": "greedy/160A-Twins",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:09:41.939Z",
+      "updatedAt": "2026-12-30T09:46:41.239Z",
       "notes": "",
       "lastSubmission": {
         "id": "403657511",
@@ -831,7 +738,7 @@
       ],
       "githubPath": "math/318A-Even-Odds",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:09:41.936Z",
+      "updatedAt": "2026-12-30T09:46:41.236Z",
       "notes": "",
       "lastSubmission": {
         "id": "403667000",
@@ -861,7 +768,7 @@
       ],
       "githubPath": "implementation/133A-HQ9",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:09:41.933Z",
+      "updatedAt": "2026-12-30T09:46:41.232Z",
       "notes": "",
       "lastSubmission": {
         "id": "403669981",
@@ -892,7 +799,7 @@
       ],
       "githubPath": "implementation/96A-Football",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-29T21:09:41.929Z",
+      "updatedAt": "2026-12-30T09:46:41.229Z",
       "notes": "",
       "lastSubmission": {
         "id": "403671876",
@@ -924,7 +831,7 @@
       ],
       "githubPath": "greedy/405A-Gravity-Flip",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:09:41.926Z",
+      "updatedAt": "2026-12-30T09:46:41.226Z",
       "notes": "",
       "lastSubmission": {
         "id": "403773725",
@@ -954,7 +861,7 @@
       ],
       "githubPath": "strings/208A-Dubstep",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:09:41.922Z",
+      "updatedAt": "2026-12-30T09:46:41.222Z",
       "notes": "",
       "lastSubmission": {
         "id": "403781901",
@@ -985,7 +892,7 @@
       ],
       "githubPath": "greedy/58A-Chat-room",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:09:41.919Z",
+      "updatedAt": "2026-12-30T09:46:41.219Z",
       "notes": "",
       "lastSubmission": {
         "id": "403783641",
@@ -1015,7 +922,7 @@
       ],
       "githubPath": "math/1A-Theatre-Square",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:09:41.916Z",
+      "updatedAt": "2026-12-30T09:46:41.216Z",
       "notes": "",
       "lastSubmission": {
         "id": "403785404",
@@ -1046,7 +953,7 @@
       ],
       "githubPath": "implementation/131A-cAPS-lOCK",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-29T21:09:41.913Z",
+      "updatedAt": "2026-12-30T09:46:41.212Z",
       "notes": "",
       "lastSubmission": {
         "id": "403786668",
@@ -1076,7 +983,7 @@
       ],
       "githubPath": "greedy/337A-Puzzles",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:09:41.910Z",
+      "updatedAt": "2026-12-30T09:46:41.209Z",
       "notes": "",
       "lastSubmission": {
         "id": "403872647",
@@ -1108,7 +1015,7 @@
       ],
       "githubPath": "greedy/149A-Business-trip",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:09:41.906Z",
+      "updatedAt": "2026-12-30T09:46:41.206Z",
       "notes": "",
       "lastSubmission": {
         "id": "403874277",
@@ -1138,7 +1045,7 @@
       ],
       "githubPath": "strings/43A-Football",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:09:41.903Z",
+      "updatedAt": "2026-12-30T09:46:41.202Z",
       "notes": "",
       "lastSubmission": {
         "id": "403885806",
@@ -1169,7 +1076,7 @@
       ],
       "githubPath": "brute-force/122A-Lucky-Division",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:09:41.900Z",
+      "updatedAt": "2026-12-30T09:46:41.199Z",
       "notes": "",
       "lastSubmission": {
         "id": "403886849",
@@ -1200,7 +1107,7 @@
       ],
       "githubPath": "implementation/69A-Young-Physicist",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-29T21:09:41.893Z",
+      "updatedAt": "2026-12-30T09:46:41.196Z",
       "notes": "",
       "lastSubmission": {
         "id": "403888102",
@@ -1231,7 +1138,7 @@
       ],
       "githubPath": "implementation/118A-String-Task",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.890Z",
+      "updatedAt": "2026-12-30T09:46:41.192Z",
       "notes": "",
       "lastSubmission": {
         "id": "403970071",
@@ -1262,7 +1169,7 @@
       ],
       "githubPath": "implementation/499B-Lecture",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.887Z",
+      "updatedAt": "2026-12-30T09:46:41.189Z",
       "notes": "",
       "lastSubmission": {
         "id": "403976426",
@@ -1293,7 +1200,7 @@
       ],
       "githubPath": "greedy/230A-Dragons",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.884Z",
+      "updatedAt": "2026-12-30T09:46:41.186Z",
       "notes": "",
       "lastSubmission": {
         "id": "403979395",
@@ -1324,7 +1231,7 @@
       ],
       "githubPath": "brute-force/479A-Expression",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.879Z",
+      "updatedAt": "2026-12-30T09:46:41.182Z",
       "notes": "",
       "lastSubmission": {
         "id": "403984656",
@@ -1354,7 +1261,7 @@
       ],
       "githubPath": "implementation/339B-Xenia-and-Ringroad",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.876Z",
+      "updatedAt": "2026-12-30T09:46:41.179Z",
       "notes": "",
       "lastSubmission": {
         "id": "403985925",
@@ -1363,6 +1270,37 @@
         "submissionUrl": "https://codeforces.com/contest/339/submission/403985925",
         "submittedAt": "2026-12-29T11:35:37.000Z",
         "timeConsumedMillis": 186,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1374C",
+      "contestId": "1374",
+      "index": "C",
+      "isGym": false,
+      "title": "Move Brackets",
+      "url": "https://codeforces.com/contest/1374/problem/C",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "greedy",
+      "customCategories": [],
+      "tags": [
+        "greedy",
+        "strings"
+      ],
+      "githubPath": "greedy/1374C-Move-Brackets",
+      "solvedDate": "2026-12-29",
+      "updatedAt": "2026-12-30T09:46:41.175Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403986852",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1374/submission/403986852",
+        "submittedAt": "2026-12-29T11:48:05.000Z",
+        "timeConsumedMillis": 78,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
@@ -1385,7 +1323,7 @@
       ],
       "githubPath": "brute-force/231A-Team",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.859Z",
+      "updatedAt": "2026-12-30T09:46:41.172Z",
       "notes": "",
       "lastSubmission": {
         "id": "404078183",
@@ -1416,7 +1354,7 @@
       ],
       "githubPath": "implementation/158A-Next-Round",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.856Z",
+      "updatedAt": "2026-12-30T09:46:41.168Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079417",
@@ -1446,7 +1384,7 @@
       ],
       "githubPath": "implementation/791A-Bear-and-Big-Brother",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.852Z",
+      "updatedAt": "2026-12-30T09:46:41.165Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079578",
@@ -1478,7 +1416,7 @@
       ],
       "githubPath": "brute-force/546A-Soldier-and-Bananas",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.846Z",
+      "updatedAt": "2026-12-30T09:46:41.161Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080084",
@@ -1509,7 +1447,7 @@
       ],
       "githubPath": "implementation/59A-Word",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.841Z",
+      "updatedAt": "2026-12-30T09:46:41.157Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080698",
@@ -1539,7 +1477,7 @@
       ],
       "githubPath": "solutions/implementation/977A-Wrong-Subtraction.py",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-29T21:09:41.837Z",
+      "updatedAt": "2026-12-30T09:46:41.152Z",
       "notes": "",
       "lastSubmission": {
         "id": "404082438",
@@ -1571,7 +1509,7 @@
       ],
       "githubPath": "solutions/binary-search/706B-Interesting-drink.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-29T21:09:41.826Z",
+      "updatedAt": "2026-12-30T09:46:41.148Z",
       "notes": "",
       "lastSubmission": {
         "id": "404082587",
@@ -1580,6 +1518,68 @@
         "submissionUrl": "https://codeforces.com/contest/706/submission/404082587",
         "submittedAt": "2026-12-29T21:08:22.532Z",
         "timeConsumedMillis": 781,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "379A",
+      "contestId": "379",
+      "index": "A",
+      "isGym": false,
+      "title": "New Year Candles",
+      "url": "https://codeforces.com/contest/379/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "solutions/implementation/379A-New-Year-Candles.py",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-30T09:46:41.143Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404104294",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/379/submission/404104294",
+        "submittedAt": "2026-12-30T07:02:51.873Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "500A",
+      "contestId": "500",
+      "index": "A",
+      "isGym": false,
+      "title": "New Year Transportation",
+      "url": "https://codeforces.com/contest/500/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "dfs and similar",
+      "customCategories": [],
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "implementation"
+      ],
+      "githubPath": "solutions/dfs-and-similar/500A-New-Year-Transportation.py",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-30T09:46:41.138Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404115806",
+        "language": "Python 3",
+        "memoryConsumedBytes": 3379200,
+        "submissionUrl": "https://codeforces.com/contest/500/submission/404115806",
+        "submittedAt": "2026-12-30T09:42:50.741Z",
+        "timeConsumedMillis": 62,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
