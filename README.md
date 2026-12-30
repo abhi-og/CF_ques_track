@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 49 | 48 | 1 | 0 | 1 | 6 | 7d |
+| 50 | 48 | 1 | 0 | 1 | 6 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 48 | 48 |
+| 800 – 1199 | 48 | 49 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,16 +25,16 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ⬜ Unsolved | `implementation` | — | — |
+| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
+| [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | `greedy` | Python 3 | [Folder](./greedy/1374C-Move-Brackets) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
-| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
-| [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
-| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | `math` | PyPy 3-64 | [Folder](./math/1328A-Divisibility-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -50,7 +50,7 @@
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
 | `greedy` | 9 | 9 |
-| `implementation` | 22 | 22 |
+| `implementation` | 22 | 23 |
 | `math` | 5 | 5 |
 | `strings` | 3 | 3 |
 
@@ -106,7 +106,7 @@
 </details>
 
 <details>
-<summary><strong>implementation</strong> — 22/22 solved</summary>
+<summary><strong>implementation</strong> — 22/23 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -130,6 +130,7 @@
 | [118A — String Task](https://codeforces.com/contest/118/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/118A-String-Task) |
 | [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
 | [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
+| [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ⬜ Unsolved | — | `implementation` | — |
 | [499B — Lecture](https://codeforces.com/contest/499/problem/B) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/499B-Lecture) |
 | [69A — Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | ✅ Solved | — | `implementation` `math` | [Folder](./implementation/69A-Young-Physicist) |
 
@@ -160,4 +161,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-29 21:09 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-30 05:47 UTC · Unsolved · Attempted · Solved · Need Review</sub>
