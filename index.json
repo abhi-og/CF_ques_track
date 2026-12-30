@@ -1,17 +1,49 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-30T07:02:53.571Z",
+  "updatedAt": "2026-12-30T09:42:52.559Z",
   "stats": {
-    "total": 50,
-    "solved": 49,
+    "total": 51,
+    "solved": 50,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 1,
     "currentStreak": 7,
-    "solvedToday": 7
+    "solvedToday": 8
   },
   "problems": [
+    {
+      "key": "500A",
+      "contestId": "500",
+      "index": "A",
+      "isGym": false,
+      "title": "New Year Transportation",
+      "url": "https://codeforces.com/contest/500/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "dfs and similar",
+      "customCategories": [],
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "implementation"
+      ],
+      "githubPath": "solutions/dfs-and-similar/500A-New-Year-Transportation.py",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-30T09:42:50.746Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404115806",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 62,
+        "memoryConsumedBytes": 3379200,
+        "submissionUrl": "https://codeforces.com/contest/500/submission/404115806",
+        "submittedAt": "2026-12-30T09:42:50.741Z"
+      }
+    },
     {
       "key": "379A",
       "contestId": "379",
@@ -29,17 +61,17 @@
       ],
       "githubPath": "solutions/implementation/379A-New-Year-Candles.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-30T07:02:51.877Z",
+      "updatedAt": "2026-12-30T07:02:58.571Z",
       "notes": "",
       "lastSubmission": {
         "id": "404104294",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 62,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/379/submission/404104294",
-        "submittedAt": "2026-12-30T07:02:51.873Z"
+        "submittedAt": "2026-12-30T07:02:51.873Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
