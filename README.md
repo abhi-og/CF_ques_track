@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 52 | 51 | 1 | 0 | 1 | 9 | 7d |
+| 53 | 52 | 1 | 0 | 1 | 10 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 51 | 51 |
+| 800 – 1199 | 52 | 52 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/124A-The-number-of-positions.py) |
 | [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
@@ -34,7 +35,6 @@
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
-| [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
 
 ## ⭐ Favourite Questions
 
@@ -52,7 +52,7 @@
 | `dfs and similar` | 1 | 1 |
 | `greedy` | 9 | 9 |
 | `implementation` | 24 | 24 |
-| `math` | 5 | 5 |
+| `math` | 6 | 6 |
 | `strings` | 3 | 3 |
 
 <details>
@@ -148,7 +148,7 @@
 </details>
 
 <details>
-<summary><strong>math</strong> — 5/5 solved</summary>
+<summary><strong>math</strong> — 6/6 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -156,6 +156,7 @@
 | [1335A — Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/1335A-Candies-and-Two-Sisters) |
 | [617A — Elephant](https://codeforces.com/contest/617/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/617A-Elephant) |
 | [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | — | `math` | [Folder](./math/318A-Even-Odds) |
+| [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/124A-The-number-of-positions.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | [Folder](./math/1A-Theatre-Square) |
 
 </details>
@@ -172,4 +173,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-30 10:10 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-30 10:26 UTC · Unsolved · Attempted · Solved · Need Review</sub>
