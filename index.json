@@ -1,17 +1,99 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-29T21:09:49.369Z",
+  "updatedAt": "2026-12-30T05:47:14.500Z",
   "stats": {
-    "total": 49,
+    "total": 50,
     "solved": 48,
     "attempted": 1,
     "review": 0,
-    "unsolved": 0,
+    "unsolved": 1,
     "favorites": 1,
     "currentStreak": 7,
     "solvedToday": 6
   },
   "problems": [
+    {
+      "key": "379A",
+      "contestId": "379",
+      "index": "A",
+      "isGym": false,
+      "title": "New Year Candles",
+      "url": "https://codeforces.com/contest/379/problem/A",
+      "rating": 1000,
+      "status": "unsolved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation"
+      ],
+      "githubPath": "implementation/379A-New-Year-Candles",
+      "solvedDate": "",
+      "updatedAt": "2026-12-30T05:47:14.494Z",
+      "notes": "",
+      "lastSubmission": null
+    },
+    {
+      "key": "71A",
+      "contestId": "71",
+      "index": "A",
+      "isGym": false,
+      "title": "Way Too Long Words",
+      "url": "https://codeforces.com/contest/71/problem/A",
+      "rating": 800,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "strings",
+      "customCategories": [],
+      "tags": [
+        "strings"
+      ],
+      "githubPath": "strings/71A-Way-Too-Long-Words",
+      "solvedDate": "2026-11-22",
+      "updatedAt": "2026-12-30T05:21:52.108Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "399477604",
+        "language": "PyPy 3-64",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
+        "submittedAt": "2026-11-22T11:14:48.000Z",
+        "timeConsumedMillis": 93,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1374C",
+      "contestId": "1374",
+      "index": "C",
+      "isGym": false,
+      "title": "Move Brackets",
+      "url": "https://codeforces.com/contest/1374/problem/C",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "greedy",
+      "customCategories": [],
+      "tags": [
+        "greedy",
+        "strings"
+      ],
+      "githubPath": "greedy/1374C-Move-Brackets",
+      "solvedDate": "2026-12-29",
+      "updatedAt": "2026-12-30T05:04:32.502Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403986852",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1374/submission/403986852",
+        "submittedAt": "2026-12-29T11:48:05.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
     {
       "key": "1996A",
       "contestId": "1996",
@@ -161,36 +243,6 @@
         "submissionUrl": "https://codeforces.com/contest/4/submission/394862313",
         "submittedAt": "2026-10-16T19:17:06.000Z",
         "timeConsumedMillis": 92,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "71A",
-      "contestId": "71",
-      "index": "A",
-      "isGym": false,
-      "title": "Way Too Long Words",
-      "url": "https://codeforces.com/contest/71/problem/A",
-      "rating": 800,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "strings",
-      "customCategories": [],
-      "tags": [
-        "strings"
-      ],
-      "githubPath": "strings/71A-Way-Too-Long-Words",
-      "solvedDate": "2026-11-22",
-      "updatedAt": "2026-12-29T21:09:41.994Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "399477604",
-        "language": "PyPy 3-64",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/71/submission/399477604",
-        "submittedAt": "2026-11-22T11:14:48.000Z",
-        "timeConsumedMillis": 93,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
@@ -1270,37 +1322,6 @@
         "submissionUrl": "https://codeforces.com/contest/339/submission/403985925",
         "submittedAt": "2026-12-29T11:35:37.000Z",
         "timeConsumedMillis": 186,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1374C",
-      "contestId": "1374",
-      "index": "C",
-      "isGym": false,
-      "title": "Move Brackets",
-      "url": "https://codeforces.com/contest/1374/problem/C",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "greedy",
-      "customCategories": [],
-      "tags": [
-        "greedy",
-        "strings"
-      ],
-      "githubPath": "greedy/1374C-Move-Brackets",
-      "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-29T21:09:41.862Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403986852",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1374/submission/403986852",
-        "submittedAt": "2026-12-29T11:48:05.000Z",
-        "timeConsumedMillis": 78,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
