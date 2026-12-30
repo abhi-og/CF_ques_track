@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-30T10:26:09.330Z",
+  "updatedAt": "2026-12-30T10:39:47.134Z",
   "stats": {
-    "total": 53,
-    "solved": 52,
+    "total": 54,
+    "solved": 53,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 1,
     "currentStreak": 7,
-    "solvedToday": 10
+    "solvedToday": 11
   },
   "problems": [
+    {
+      "key": "268B",
+      "contestId": "268",
+      "index": "B",
+      "isGym": false,
+      "title": "Buttons",
+      "url": "https://codeforces.com/contest/268/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "implementation",
+      "customCategories": [],
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "githubPath": "solutions/implementation/268B-Buttons.py",
+      "solvedDate": "2026-12-30",
+      "updatedAt": "2026-12-30T10:39:45.325Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404119709",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 124,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/268/submission/404119709",
+        "submittedAt": "2026-12-30T10:39:45.320Z"
+      }
+    },
     {
       "key": "124A",
       "contestId": "124",
@@ -29,17 +60,17 @@
       ],
       "githubPath": "solutions/math/124A-The-number-of-positions.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-30T10:26:07.609Z",
+      "updatedAt": "2026-12-30T10:26:14.577Z",
       "notes": "",
       "lastSubmission": {
         "id": "404118754",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 92,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/124/submission/404118754",
-        "submittedAt": "2026-12-30T10:26:07.604Z"
+        "submittedAt": "2026-12-30T10:26:07.604Z",
+        "timeConsumedMillis": 92,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
