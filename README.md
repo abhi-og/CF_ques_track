@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 53 | 52 | 1 | 0 | 1 | 10 | 7d |
+| 54 | 53 | 1 | 0 | 1 | 11 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 52 | 52 |
+| 800 – 1199 | 53 | 53 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/268B-Buttons.py) |
 | [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/124A-The-number-of-positions.py) |
 | [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
@@ -34,7 +35,6 @@
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
-| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 
 ## ⭐ Favourite Questions
 
@@ -51,7 +51,7 @@
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
 | `greedy` | 9 | 9 |
-| `implementation` | 24 | 24 |
+| `implementation` | 25 | 25 |
 | `math` | 6 | 6 |
 | `strings` | 3 | 3 |
 
@@ -116,7 +116,7 @@
 </details>
 
 <details>
-<summary><strong>implementation</strong> — 24/24 solved</summary>
+<summary><strong>implementation</strong> — 25/25 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -139,6 +139,7 @@
 | [96A — Football](https://codeforces.com/contest/96/problem/A) | 900 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/96A-Football) |
 | [118A — String Task](https://codeforces.com/contest/118/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/118A-String-Task) |
 | [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
+| [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | — | `implementation` `math` | [Code](./solutions/implementation/268B-Buttons.py) |
 | [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
 | [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/379A-New-Year-Candles.py) |
 | [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | — | `implementation` `math` | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
@@ -173,4 +174,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-30 10:26 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-30 10:39 UTC · Unsolved · Attempted · Solved · Need Review</sub>
