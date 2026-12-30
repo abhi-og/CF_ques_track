@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 51 | 50 | 1 | 0 | 1 | 8 | 7d |
+| 52 | 51 | 1 | 0 | 1 | 9 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 50 | 50 |
+| 800 – 1199 | 51 | 51 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
@@ -34,7 +35,6 @@
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 | [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 | [200B — Drinks](https://codeforces.com/contest/200/problem/B) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/200B-Drinks) |
-| [1328A — Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | ✅ Solved | `math` | PyPy 3-64 | [Folder](./math/1328A-Divisibility-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -51,7 +51,7 @@
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
 | `greedy` | 9 | 9 |
-| `implementation` | 23 | 23 |
+| `implementation` | 24 | 24 |
 | `math` | 5 | 5 |
 | `strings` | 3 | 3 |
 
@@ -116,7 +116,7 @@
 </details>
 
 <details>
-<summary><strong>implementation</strong> — 23/23 solved</summary>
+<summary><strong>implementation</strong> — 24/24 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -141,6 +141,7 @@
 | [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
 | [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
 | [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/379A-New-Year-Candles.py) |
+| [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | — | `implementation` `math` | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [499B — Lecture](https://codeforces.com/contest/499/problem/B) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/499B-Lecture) |
 | [69A — Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | ✅ Solved | — | `implementation` `math` | [Folder](./implementation/69A-Young-Physicist) |
 
@@ -171,4 +172,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-30 09:46 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-30 10:10 UTC · Unsolved · Attempted · Solved · Need Review</sub>
