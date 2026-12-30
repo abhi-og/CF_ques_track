@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 50 | 49 | 1 | 0 | 1 | 7 | 7d |
+| 51 | 50 | 1 | 0 | 1 | 8 | 7d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 49 | 49 |
+| 800 – 1199 | 50 | 50 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [500A — New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | ✅ Solved | `dfs and similar` | Python 3 | [Code](./solutions/dfs-and-similar/500A-New-Year-Transportation.py) |
 | [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/379A-New-Year-Candles.py) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | `greedy` | Python 3 | [Folder](./greedy/1374C-Move-Brackets) |
@@ -34,7 +35,6 @@
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
-| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 
 ## ⭐ Favourite Questions
 
@@ -49,6 +49,7 @@
 | `binary search` | 2 | 2 |
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
+| `dfs and similar` | 1 | 1 |
 | `greedy` | 9 | 9 |
 | `implementation` | 23 | 23 |
 | `math` | 5 | 5 |
@@ -85,6 +86,15 @@
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [2305E — No Trace](https://codeforces.com/contest/2305/problem/E) | 1400 | 🟡 Attempted | — | `combinatorics` `data structures` `greedy` | [Folder](./combinatorics/2305E-No-Trace) |
+
+</details>
+
+<details>
+<summary><strong>dfs and similar</strong> — 1/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [500A — New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | ✅ Solved | — | `dfs and similar` `graphs` `implementation` | [Code](./solutions/dfs-and-similar/500A-New-Year-Transportation.py) |
 
 </details>
 
@@ -161,4 +171,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-30 07:02 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-30 09:42 UTC · Unsolved · Attempted · Solved · Need Review</sub>
