@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 58 | 57 | 1 | 0 | 2 | 4 | 8d |
+| 59 | 57 | 1 | 0 | 2 | 4 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 57 | 57 |
+| 800 – 1199 | 57 | 58 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ⬜ Unsolved | `brute force` | — | — |
 | [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
@@ -34,7 +35,6 @@
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
-| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 
 ## ⭐ Favourite Questions
 
@@ -48,7 +48,7 @@
 | Category | Solved | Total |
 | --- | :---: | :---: |
 | `binary search` | 3 | 3 |
-| `brute force` | 7 | 7 |
+| `brute force` | 7 | 8 |
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<summary><strong>brute force</strong> — 7/7 solved</summary>
+<summary><strong>brute force</strong> — 7/8 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -79,6 +79,7 @@
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
+| [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ⬜ Unsolved | — | `brute force` `greedy` `math` | — |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
 </details>
@@ -197,4 +198,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 11:48 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 11:54 UTC · Unsolved · Attempted · Solved · Need Review</sub>
