@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 59 | 58 | 1 | 0 | 2 | 5 | 8d |
+| 59 | 58 | 1 | 0 | 3 | 5 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -40,6 +40,7 @@
 
 | Problem | Rating | Status | Tags | Code |
 | --- | :---: | --- | --- | :---: |
+| [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
@@ -79,7 +80,7 @@
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/4A-Watermelon) |
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
-| [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | — | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
+| [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | ⭐ | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
 </details>
@@ -198,4 +199,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 11:58 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 11:59 UTC · Unsolved · Attempted · Solved · Need Review</sub>
