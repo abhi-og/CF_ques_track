@@ -1,17 +1,40 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T11:48:26.616Z",
+  "updatedAt": "2026-12-31T11:54:09.197Z",
   "stats": {
-    "total": 58,
+    "total": 59,
     "solved": 57,
     "attempted": 1,
     "review": 0,
-    "unsolved": 0,
+    "unsolved": 1,
     "favorites": 2,
     "currentStreak": 8,
     "solvedToday": 4
   },
   "problems": [
+    {
+      "key": "1359A",
+      "contestId": "1359",
+      "index": "A",
+      "isGym": false,
+      "title": "Berland Poker",
+      "url": "https://codeforces.com/contest/1359/problem/A",
+      "rating": 1000,
+      "status": "unsolved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "greedy",
+        "math"
+      ],
+      "githubPath": "brute-force/1359A-Berland-Poker",
+      "solvedDate": "",
+      "updatedAt": "2026-12-31T11:54:09.184Z",
+      "notes": "",
+      "lastSubmission": null
+    },
     {
       "key": "1182A",
       "contestId": "1182",
@@ -30,17 +53,17 @@
       ],
       "githubPath": "solutions/dp/1182A-Filling-Shapes.py",
       "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:48:24.807Z",
+      "updatedAt": "2026-12-31T11:48:32.010Z",
       "notes": "",
       "lastSubmission": {
         "id": "404203121",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 46,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1182/submission/404203121",
-        "submittedAt": "2026-12-31T11:48:24.800Z"
+        "submittedAt": "2026-12-31T11:48:24.800Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
