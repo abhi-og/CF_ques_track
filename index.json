@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T11:28:56.586Z",
+  "updatedAt": "2026-12-31T11:48:26.616Z",
   "stats": {
-    "total": 57,
-    "solved": 56,
+    "total": 58,
+    "solved": 57,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 2,
     "currentStreak": 8,
-    "solvedToday": 3
+    "solvedToday": 4
   },
   "problems": [
+    {
+      "key": "1182A",
+      "contestId": "1182",
+      "index": "A",
+      "isGym": false,
+      "title": "Filling Shapes",
+      "url": "https://codeforces.com/contest/1182/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "dp",
+      "customCategories": [],
+      "tags": [
+        "dp",
+        "math"
+      ],
+      "githubPath": "solutions/dp/1182A-Filling-Shapes.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2026-12-31T11:48:24.807Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404203121",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 46,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1182/submission/404203121",
+        "submittedAt": "2026-12-31T11:48:24.800Z"
+      }
+    },
     {
       "key": "1476A",
       "contestId": "1476",
@@ -32,17 +63,17 @@
       ],
       "githubPath": "solutions/binary-search/1476A-K-divisible-Sum.py",
       "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:28:56.142Z",
+      "updatedAt": "2026-12-31T11:35:43.258Z",
       "notes": "",
       "lastSubmission": {
         "id": "404201907",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 78,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1476/submission/404201907",
-        "submittedAt": "2026-12-31T11:28:33.000Z"
+        "submittedAt": "2026-12-31T11:28:33.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
