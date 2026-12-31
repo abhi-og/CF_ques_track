@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 57 | 56 | 1 | 0 | 2 | 3 | 8d |
+| 58 | 57 | 1 | 0 | 2 | 4 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 56 | 56 |
+| 800 – 1199 | 57 | 57 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
@@ -34,7 +35,6 @@
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
-| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -51,6 +51,7 @@
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
+| `dp` | 1 | 1 |
 | `greedy` | 10 | 10 |
 | `implementation` | 25 | 25 |
 | `math` | 7 | 7 |
@@ -97,6 +98,15 @@
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [500A — New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | ✅ Solved | — | `dfs and similar` `graphs` `implementation` | [Code](./solutions/dfs-and-similar/500A-New-Year-Transportation.py) |
+
+</details>
+
+<details>
+<summary><strong>dp</strong> — 1/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | — | `dp` `math` | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 
 </details>
 
@@ -187,4 +197,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 11:28 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 11:48 UTC · Unsolved · Attempted · Solved · Need Review</sub>
