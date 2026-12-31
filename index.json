@@ -1,17 +1,50 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T10:40:12.505Z",
+  "updatedAt": "2026-12-31T11:28:42.123Z",
   "stats": {
-    "total": 56,
-    "solved": 55,
+    "total": 57,
+    "solved": 56,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 1,
     "currentStreak": 8,
-    "solvedToday": 2
+    "solvedToday": 3
   },
   "problems": [
+    {
+      "key": "1476A",
+      "contestId": "1476",
+      "index": "A",
+      "isGym": false,
+      "title": "K-divisible Sum",
+      "url": "https://codeforces.com/contest/1476/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "binary search",
+      "customCategories": [],
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "githubPath": "solutions/binary-search/1476A-K-divisible-Sum.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2026-12-31T11:28:40.234Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404201907",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 78,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1476/submission/404201907",
+        "submittedAt": "2026-12-31T11:28:40.228Z"
+      }
+    },
     {
       "key": "1353C",
       "contestId": "1353",
@@ -29,17 +62,17 @@
       ],
       "githubPath": "solutions/math/1353C-Board-Moves.py",
       "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T10:40:10.681Z",
+      "updatedAt": "2026-12-31T10:40:17.965Z",
       "notes": "",
       "lastSubmission": {
         "id": "404198648",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 78,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1353/submission/404198648",
-        "submittedAt": "2026-12-31T10:40:10.676Z"
+        "submittedAt": "2026-12-31T10:40:10.676Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
