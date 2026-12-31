@@ -1,13 +1,13 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T11:58:54.195Z",
+  "updatedAt": "2026-12-31T11:59:08.865Z",
   "stats": {
     "total": 59,
     "solved": 58,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
-    "favorites": 2,
+    "favorites": 3,
     "currentStreak": 8,
     "solvedToday": 5
   },
@@ -21,7 +21,7 @@
       "url": "https://codeforces.com/contest/1359/problem/A",
       "rating": 1000,
       "status": "solved",
-      "favorite": false,
+      "favorite": true,
       "primaryCategory": "brute force",
       "customCategories": [],
       "tags": [
@@ -31,7 +31,7 @@
       ],
       "githubPath": "solutions/brute-force/1359A-Berland-Poker.py",
       "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:58:52.481Z",
+      "updatedAt": "2026-12-31T11:59:08.419Z",
       "notes": "",
       "lastSubmission": {
         "id": "404203697",
@@ -41,7 +41,7 @@
         "timeConsumedMillis": 62,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1359/submission/404203697",
-        "submittedAt": "2026-12-31T11:58:52.476Z"
+        "submittedAt": "2026-12-31T11:58:29.000Z"
       }
     },
     {
