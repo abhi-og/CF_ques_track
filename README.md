@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | — |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
@@ -34,7 +35,6 @@
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
-| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 
 ## ⭐ Favourite Questions
 
@@ -174,7 +174,7 @@
 | [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | — | `math` | [Folder](./math/318A-Even-Odds) |
 | [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/124A-The-number-of-positions.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/1353C-Board-Moves.py) |
-| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | [Folder](./math/1A-Theatre-Square) |
+| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | — |
 
 </details>
 
@@ -199,4 +199,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 11:59 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 14:06 UTC · Unsolved · Attempted · Solved · Need Review</sub>
