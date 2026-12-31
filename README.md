@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 54 | 53 | 1 | 0 | 1 | 11 | 7d |
+| 55 | 54 | 1 | 0 | 1 | 1 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 53 | 53 |
+| 800 – 1199 | 54 | 54 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,7 +25,9 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/268B-Buttons.py) |
+| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 | [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/124A-The-number-of-positions.py) |
 | [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
@@ -33,8 +35,6 @@
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
-| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
-| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -50,7 +50,7 @@
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
-| `greedy` | 9 | 9 |
+| `greedy` | 10 | 10 |
 | `implementation` | 25 | 25 |
 | `math` | 6 | 6 |
 | `strings` | 3 | 3 |
@@ -99,7 +99,7 @@
 </details>
 
 <details>
-<summary><strong>greedy</strong> — 9/9 solved</summary>
+<summary><strong>greedy</strong> — 10/10 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -109,6 +109,7 @@
 | [160A — Twins](https://codeforces.com/contest/160/problem/A) | 900 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/160A-Twins) |
 | [337A — Puzzles](https://codeforces.com/contest/337/problem/A) | 900 | ✅ Solved | — | `greedy` | [Folder](./greedy/337A-Puzzles) |
 | [405A — Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | ✅ Solved | — | `greedy` `implementation` `sortings` | [Folder](./greedy/405A-Gravity-Flip) |
+| [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | — | `greedy` `math` | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/1374C-Move-Brackets) |
 | [230A — Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/230A-Dragons) |
 | [58A — Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/58A-Chat-room) |
@@ -174,4 +175,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-30 10:39 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 09:53 UTC · Unsolved · Attempted · Solved · Need Review</sub>
