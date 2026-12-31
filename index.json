@@ -1,15 +1,15 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T11:54:09.197Z",
+  "updatedAt": "2026-12-31T11:58:54.195Z",
   "stats": {
     "total": 59,
-    "solved": 57,
+    "solved": 58,
     "attempted": 1,
     "review": 0,
-    "unsolved": 1,
+    "unsolved": 0,
     "favorites": 2,
     "currentStreak": 8,
-    "solvedToday": 4
+    "solvedToday": 5
   },
   "problems": [
     {
@@ -20,7 +20,7 @@
       "title": "Berland Poker",
       "url": "https://codeforces.com/contest/1359/problem/A",
       "rating": 1000,
-      "status": "unsolved",
+      "status": "solved",
       "favorite": false,
       "primaryCategory": "brute force",
       "customCategories": [],
@@ -29,11 +29,20 @@
         "greedy",
         "math"
       ],
-      "githubPath": "brute-force/1359A-Berland-Poker",
-      "solvedDate": "",
-      "updatedAt": "2026-12-31T11:54:09.184Z",
+      "githubPath": "solutions/brute-force/1359A-Berland-Poker.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2026-12-31T11:58:52.481Z",
       "notes": "",
-      "lastSubmission": null
+      "lastSubmission": {
+        "id": "404203697",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 62,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1359/submission/404203697",
+        "submittedAt": "2026-12-31T11:58:52.476Z"
+      }
     },
     {
       "key": "1182A",
