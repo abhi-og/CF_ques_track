@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 56 | 55 | 1 | 0 | 1 | 2 | 8d |
+| 57 | 56 | 1 | 0 | 1 | 3 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 55 | 55 |
+| 800 – 1199 | 56 | 56 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
@@ -34,7 +35,6 @@
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
-| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 
 ## ⭐ Favourite Questions
 
@@ -46,7 +46,7 @@
 
 | Category | Solved | Total |
 | --- | :---: | :---: |
-| `binary search` | 2 | 2 |
+| `binary search` | 3 | 3 |
 | `brute force` | 7 | 7 |
 | `combinatorics` | 0 | 1 |
 | `dfs and similar` | 1 | 1 |
@@ -56,11 +56,12 @@
 | `strings` | 3 | 3 |
 
 <details>
-<summary><strong>binary search</strong> — 2/2 solved</summary>
+<summary><strong>binary search</strong> — 3/3 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | — | `binary search` `math` `ternary search` | [Folder](./binary-search/1996A-Legs) |
+| [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | — | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | ⭐ | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
 </details>
@@ -185,4 +186,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 10:40 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 11:28 UTC · Unsolved · Attempted · Solved · Need Review</sub>
