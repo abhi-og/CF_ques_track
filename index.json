@@ -1,6 +1,6 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2026-12-31T11:59:08.865Z",
+  "updatedAt": "2026-12-31T14:06:22.398Z",
   "stats": {
     "total": 59,
     "solved": 58,
@@ -12,6 +12,36 @@
     "solvedToday": 5
   },
   "problems": [
+    {
+      "key": "1A",
+      "contestId": "1",
+      "index": "A",
+      "isGym": false,
+      "title": "Theatre Square",
+      "url": "https://codeforces.com/contest/1/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "math",
+      "customCategories": [],
+      "tags": [
+        "math"
+      ],
+      "githubPath": "math/1A-Theatre-Square",
+      "solvedDate": "2026-12-27",
+      "updatedAt": "2026-12-31T14:06:22.383Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "403785404",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 46,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1/submission/403785404",
+        "submittedAt": "2026-12-27T07:15:36.000Z"
+      }
+    },
     {
       "key": "1359A",
       "contestId": "1359",
@@ -31,17 +61,17 @@
       ],
       "githubPath": "solutions/brute-force/1359A-Berland-Poker.py",
       "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:59:08.419Z",
+      "updatedAt": "2026-12-31T12:01:14.117Z",
       "notes": "",
       "lastSubmission": {
         "id": "404203697",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 62,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1359/submission/404203697",
-        "submittedAt": "2026-12-31T11:58:29.000Z"
+        "submittedAt": "2026-12-31T11:58:29.000Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
@@ -1058,36 +1088,6 @@
         "submissionUrl": "https://codeforces.com/contest/58/submission/403783641",
         "submittedAt": "2026-12-27T06:53:27.000Z",
         "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1A",
-      "contestId": "1",
-      "index": "A",
-      "isGym": false,
-      "title": "Theatre Square",
-      "url": "https://codeforces.com/contest/1/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "math",
-      "customCategories": [],
-      "tags": [
-        "math"
-      ],
-      "githubPath": "math/1A-Theatre-Square",
-      "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T09:57:16.315Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "403785404",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1/submission/403785404",
-        "submittedAt": "2026-12-27T07:15:36.000Z",
-        "timeConsumedMillis": 46,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
