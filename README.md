@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 55 | 54 | 1 | 0 | 1 | 1 | 8d |
+| 56 | 55 | 1 | 0 | 1 | 2 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 54 | 54 |
+| 800 – 1199 | 55 | 55 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,16 +25,16 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
-| [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/268B-Buttons.py) |
-| [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
-| [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/124A-The-number-of-positions.py) |
-| [476A — Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/476A-Dreamoon-and-Stairs.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
+| [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
+| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
+| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 
 ## ⭐ Favourite Questions
 
@@ -52,7 +52,7 @@
 | `dfs and similar` | 1 | 1 |
 | `greedy` | 10 | 10 |
 | `implementation` | 25 | 25 |
-| `math` | 6 | 6 |
+| `math` | 7 | 7 |
 | `strings` | 3 | 3 |
 
 <details>
@@ -150,7 +150,7 @@
 </details>
 
 <details>
-<summary><strong>math</strong> — 6/6 solved</summary>
+<summary><strong>math</strong> — 7/7 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -159,6 +159,7 @@
 | [617A — Elephant](https://codeforces.com/contest/617/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/617A-Elephant) |
 | [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | — | `math` | [Folder](./math/318A-Even-Odds) |
 | [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/124A-The-number-of-positions.py) |
+| [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/1353C-Board-Moves.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | [Folder](./math/1A-Theatre-Square) |
 
 </details>
@@ -184,4 +185,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 09:56 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2026-12-31 10:40 UTC · Unsolved · Attempted · Solved · Need Review</sub>
