@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 57 | 56 | 1 | 0 | 1 | 3 | 8d |
+| 57 | 56 | 1 | 0 | 2 | 3 | 8d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -40,6 +40,7 @@
 
 | Problem | Rating | Status | Tags | Code |
 | --- | :---: | --- | --- | :---: |
+| [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
 ## 📂 Category-wise Questions
@@ -61,7 +62,7 @@
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | — | `binary search` `math` `ternary search` | [Folder](./binary-search/1996A-Legs) |
-| [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | — | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
+| [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | ⭐ | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | ⭐ | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 
 </details>
