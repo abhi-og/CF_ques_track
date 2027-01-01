@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-01T09:47:30.402Z",
+  "updatedAt": "2027-01-01T11:41:28.453Z",
   "stats": {
-    "total": 60,
-    "solved": 59,
+    "total": 61,
+    "solved": 60,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
-    "favorites": 3,
+    "favorites": 4,
     "currentStreak": 9,
-    "solvedToday": 1
+    "solvedToday": 2
   },
   "problems": [
+    {
+      "key": "1312B",
+      "contestId": "1312",
+      "index": "B",
+      "isGym": false,
+      "title": "Bogosort",
+      "url": "https://codeforces.com/contest/1312/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": true,
+      "primaryCategory": "constructive algorithms",
+      "customCategories": [],
+      "tags": [
+        "constructive algorithms",
+        "sortings"
+      ],
+      "githubPath": "solutions/constructive-algorithms/1312B-Bogosort.py",
+      "solvedDate": "2027-01-01",
+      "updatedAt": "2027-01-01T11:41:26.501Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404268120",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 62,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1312/submission/404268120",
+        "submittedAt": "2027-01-01T11:41:26.495Z"
+      }
+    },
     {
       "key": "1256A",
       "contestId": "1256",
@@ -29,17 +60,17 @@
       ],
       "githubPath": "solutions/math/1256A-Payment-Without-Change.py",
       "solvedDate": "2027-01-01",
-      "updatedAt": "2027-01-01T09:47:28.650Z",
+      "updatedAt": "2027-01-01T09:47:37.010Z",
       "notes": "",
       "lastSubmission": {
         "id": "404262046",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 93,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1256/submission/404262046",
-        "submittedAt": "2027-01-01T09:47:28.645Z"
+        "submittedAt": "2027-01-01T09:47:28.645Z",
+        "timeConsumedMillis": 93,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
