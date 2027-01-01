@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 60 | 59 | 1 | 0 | 3 | 1 | 9d |
+| 61 | 60 | 1 | 0 | 4 | 2 | 9d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 59 | 59 |
+| 800 – 1199 | 60 | 60 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 | [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Folder](./solutions/math) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
@@ -34,12 +35,12 @@
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
-| [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 
 ## ⭐ Favourite Questions
 
 | Problem | Rating | Status | Tags | Code |
 | --- | :---: | --- | --- | :---: |
+| [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` `sortings` | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
@@ -51,6 +52,7 @@
 | `binary search` | 3 | 3 |
 | `brute force` | 8 | 8 |
 | `combinatorics` | 0 | 1 |
+| `constructive algorithms` | 1 | 1 |
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
 | `greedy` | 10 | 10 |
@@ -91,6 +93,15 @@
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [2305E — No Trace](https://codeforces.com/contest/2305/problem/E) | 1400 | 🟡 Attempted | — | `combinatorics` `data structures` `greedy` | [Folder](./combinatorics/2305E-No-Trace) |
+
+</details>
+
+<details>
+<summary><strong>constructive algorithms</strong> — 1/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | ⭐ | `constructive algorithms` `sortings` | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 
 </details>
 
@@ -200,4 +211,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-01 09:47 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-01 11:41 UTC · Unsolved · Attempted · Solved · Need Review</sub>
