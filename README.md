@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 61 | 60 | 1 | 0 | 4 | 2 | 9d |
+| 62 | 61 | 1 | 0 | 4 | 3 | 9d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 60 | 60 |
+| 800 – 1199 | 61 | 61 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 | [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Folder](./solutions/math) |
@@ -34,7 +35,6 @@
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
-| [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 
 ## ⭐ Favourite Questions
 
@@ -55,7 +55,7 @@
 | `constructive algorithms` | 1 | 1 |
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
-| `greedy` | 10 | 10 |
+| `greedy` | 11 | 11 |
 | `implementation` | 25 | 25 |
 | `math` | 8 | 8 |
 | `strings` | 3 | 3 |
@@ -124,7 +124,7 @@
 </details>
 
 <details>
-<summary><strong>greedy</strong> — 10/10 solved</summary>
+<summary><strong>greedy</strong> — 11/11 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -135,6 +135,7 @@
 | [337A — Puzzles](https://codeforces.com/contest/337/problem/A) | 900 | ✅ Solved | — | `greedy` | [Folder](./greedy/337A-Puzzles) |
 | [405A — Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | ✅ Solved | — | `greedy` `implementation` `sortings` | [Folder](./greedy/405A-Gravity-Flip) |
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | — | `greedy` `math` | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
+| [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | — | `greedy` `implementation` `math` | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/1374C-Move-Brackets) |
 | [230A — Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/230A-Dragons) |
 | [58A — Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/58A-Chat-room) |
@@ -211,4 +212,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-01 11:41 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-01 13:40 UTC · Unsolved · Attempted · Solved · Need Review</sub>
