@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 59 | 58 | 1 | 0 | 3 | 5 | 8d |
+| 60 | 59 | 1 | 0 | 3 | 1 | 9d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 58 | 58 |
+| 800 – 1199 | 59 | 59 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,7 +25,8 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | — |
+| [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
+| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Folder](./solutions/math) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
@@ -34,7 +35,6 @@
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
-| [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 
 ## ⭐ Favourite Questions
 
@@ -55,7 +55,7 @@
 | `dp` | 1 | 1 |
 | `greedy` | 10 | 10 |
 | `implementation` | 25 | 25 |
-| `math` | 7 | 7 |
+| `math` | 8 | 8 |
 | `strings` | 3 | 3 |
 
 <details>
@@ -164,7 +164,7 @@
 </details>
 
 <details>
-<summary><strong>math</strong> — 7/7 solved</summary>
+<summary><strong>math</strong> — 8/8 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -173,8 +173,9 @@
 | [617A — Elephant](https://codeforces.com/contest/617/problem/A) | 800 | ✅ Solved | — | `math` | [Folder](./math/617A-Elephant) |
 | [318A — Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | ✅ Solved | — | `math` | [Folder](./math/318A-Even-Odds) |
 | [124A — The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/124A-The-number-of-positions.py) |
+| [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | — | `math` | [Code](./solutions/math/1353C-Board-Moves.py) |
-| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | — |
+| [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | — | `math` | [Folder](./solutions/math) |
 
 </details>
 
@@ -199,4 +200,4 @@
 </details>
 
 ---
-<sub>Last synced: 2026-12-31 14:06 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-01 09:47 UTC · Unsolved · Attempted · Solved · Need Review</sub>
