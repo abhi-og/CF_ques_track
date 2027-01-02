@@ -4,22 +4,22 @@ t = int(input())
 
 for i in range(t):
     n = int(input())
-    a = list(map(int,input().split()))
+    red = list(map(int,input().split()))
     m = int(input())
-    b = list(map(int,input().split()))
+    blue = list(map(int,input().split()))
     
     curr = 0
-    max_a = 0
-    for x in a:
+    max_red = 0
+    for x in red:
         curr = curr + x
-        if curr > max_a:
-            max_a = curr
+        if curr > max_red:
+            max_red = curr
     
     car = 0 
-    max_b = 0
-    for y in b:
+    max_blue = 0
+    for y in blue:
         car = car + y
-        if car > max_b:
-            max_b = car
+        if car > max_blue:
+            max_blue = car
     
-    print(max_a + max_b)
+    print(max_red + max_blue)
