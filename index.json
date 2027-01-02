@@ -1,17 +1,49 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-02T10:58:15.379Z",
+  "updatedAt": "2027-01-02T11:07:45.381Z",
   "stats": {
-    "total": 68,
-    "solved": 67,
+    "total": 69,
+    "solved": 68,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 6,
     "currentStreak": 10,
-    "solvedToday": 6
+    "solvedToday": 7
   },
   "problems": [
+    {
+      "key": "1490B",
+      "contestId": "1490",
+      "index": "B",
+      "isGym": false,
+      "title": "Balanced Remainders",
+      "url": "https://codeforces.com/contest/1490/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math"
+      ],
+      "githubPath": "solutions/brute-force/1490B-Balanced-Remainders.py",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T11:07:43.548Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404377874",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 109,
+        "memoryConsumedBytes": 2457600,
+        "submissionUrl": "https://codeforces.com/contest/1490/submission/404377874",
+        "submittedAt": "2027-01-02T11:07:43.541Z"
+      }
+    },
     {
       "key": "1469B",
       "contestId": "1469",
@@ -30,17 +62,17 @@
       ],
       "githubPath": "solutions/dp/1469B-Red-and-Blue.py",
       "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T10:58:13.698Z",
+      "updatedAt": "2027-01-02T10:58:22.797Z",
       "notes": "",
       "lastSubmission": {
         "id": "404377068",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 140,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1469/submission/404377068",
-        "submittedAt": "2027-01-02T10:58:13.693Z"
+        "submittedAt": "2027-01-02T10:58:13.693Z",
+        "timeConsumedMillis": 140,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
