@@ -9,22 +9,24 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 62 | 61 | 1 | 0 | 4 | 3 | 9d |
+| 64 | 62 | 2 | 0 | 4 | 1 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 61 | 61 |
+| 800 – 1199 | 62 | 62 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
-| Unrated | 0 | 0 |
+| Unrated | 0 | 1 |
 
 ## 🕒 Recent Activity
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | — |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | — | 🟡 Attempted | `uncategorized` | — | — |
 | [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 | [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
@@ -33,8 +35,6 @@
 | [1182A — Filling Shapes](https://codeforces.com/contest/1182/problem/A) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1182A-Filling-Shapes.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` | Python 3 | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [1353C — Board Moves](https://codeforces.com/contest/1353/problem/C) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1353C-Board-Moves.py) |
-| [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
-| [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
 
 ## ⭐ Favourite Questions
 
@@ -52,13 +52,14 @@
 | `binary search` | 3 | 3 |
 | `brute force` | 8 | 8 |
 | `combinatorics` | 0 | 1 |
-| `constructive algorithms` | 1 | 1 |
+| `constructive algorithms` | 2 | 2 |
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
 | `greedy` | 11 | 11 |
 | `implementation` | 25 | 25 |
 | `math` | 8 | 8 |
 | `strings` | 3 | 3 |
+| `uncategorized` | 0 | 1 |
 
 <details>
 <summary><strong>binary search</strong> — 3/3 solved</summary>
@@ -97,11 +98,12 @@
 </details>
 
 <details>
-<summary><strong>constructive algorithms</strong> — 1/1 solved</summary>
+<summary><strong>constructive algorithms</strong> — 2/2 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | ⭐ | `constructive algorithms` `sortings` | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
+| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | — | `constructive algorithms` `data structures` `greedy` | — |
 
 </details>
 
@@ -202,6 +204,15 @@
 
 </details>
 
+<details>
+<summary><strong>uncategorized</strong> — 0/1 solved</summary>
+
+| Problem | Rating | Status | Fav | Tags | Code |
+| --- | :---: | --- | :---: | --- | :---: |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | — | 🟡 Attempted | — | — | — |
+
+</details>
+
 ## 📝 Notes
 
 <details>
@@ -212,4 +223,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-01 13:40 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 06:32 UTC · Unsolved · Attempted · Solved · Need Review</sub>
