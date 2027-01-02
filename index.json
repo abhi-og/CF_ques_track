@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-02T10:36:13.542Z",
+  "updatedAt": "2027-01-02T10:50:17.540Z",
   "stats": {
-    "total": 67,
-    "solved": 66,
+    "total": 68,
+    "solved": 67,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
-    "favorites": 5,
+    "favorites": 6,
     "currentStreak": 10,
-    "solvedToday": 5
+    "solvedToday": 6
   },
   "problems": [
+    {
+      "key": "1469B",
+      "contestId": "1469",
+      "index": "B",
+      "isGym": false,
+      "title": "Red and Blue",
+      "url": "https://codeforces.com/contest/1469/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "dp",
+      "customCategories": [],
+      "tags": [
+        "dp",
+        "greedy"
+      ],
+      "githubPath": "solutions/dp/1469B-Red-and-Blue.py",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T10:50:15.808Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404376433",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 125,
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1469/submission/404376433",
+        "submittedAt": "2027-01-02T10:50:15.802Z"
+      }
+    },
     {
       "key": "1447B",
       "contestId": "1447",
@@ -21,7 +52,7 @@
       "url": "https://codeforces.com/contest/1447/problem/B",
       "rating": 1000,
       "status": "solved",
-      "favorite": false,
+      "favorite": true,
       "primaryCategory": "greedy",
       "customCategories": [],
       "tags": [
@@ -30,17 +61,17 @@
       ],
       "githubPath": "solutions/greedy/1447B-Numbers-Box.py",
       "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T10:36:11.656Z",
+      "updatedAt": "2027-01-02T10:36:20.609Z",
       "notes": "",
       "lastSubmission": {
         "id": "404375254",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 78,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1447/submission/404375254",
-        "submittedAt": "2027-01-02T10:36:11.650Z"
+        "submittedAt": "2027-01-02T10:36:11.650Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
