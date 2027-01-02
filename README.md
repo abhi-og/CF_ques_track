@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 66 | 65 | 1 | 0 | 5 | 4 | 10d |
+| 67 | 66 | 1 | 0 | 5 | 5 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 65 | 65 |
+| 800 – 1199 | 66 | 66 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1447B — Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1447B-Numbers-Box.py) |
 | [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
 | [1473B — String LCM](https://codeforces.com/contest/1473/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1473B-String-LCM.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Folder](./solutions/math) |
@@ -34,7 +35,6 @@
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
-| [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
 
 ## ⭐ Favourite Questions
 
@@ -56,7 +56,7 @@
 | `constructive algorithms` | 2 | 2 |
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
-| `greedy` | 11 | 11 |
+| `greedy` | 12 | 12 |
 | `implementation` | 26 | 26 |
 | `math` | 8 | 8 |
 | `strings` | 3 | 3 |
@@ -128,7 +128,7 @@
 </details>
 
 <details>
-<summary><strong>greedy</strong> — 11/11 solved</summary>
+<summary><strong>greedy</strong> — 12/12 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -141,6 +141,7 @@
 | [1342A — Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | ✅ Solved | — | `greedy` `math` | [Code](./solutions/greedy/1342A-Road-To-Zero.py) |
 | [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | — | `greedy` `implementation` `math` | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1374C — Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/1374C-Move-Brackets) |
+| [1447B — Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | ✅ Solved | — | `greedy` `math` | [Code](./solutions/greedy/1447B-Numbers-Box.py) |
 | [230A — Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | ✅ Solved | — | `greedy` `sortings` | [Folder](./greedy/230A-Dragons) |
 | [58A — Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | ✅ Solved | — | `greedy` `strings` | [Folder](./greedy/58A-Chat-room) |
 
@@ -217,4 +218,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 09:53 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 10:36 UTC · Unsolved · Attempted · Solved · Need Review</sub>
