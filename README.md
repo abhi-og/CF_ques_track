@@ -9,7 +9,7 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 66 | 65 | 1 | 0 | 4 | 4 | 10d |
+| 66 | 65 | 1 | 0 | 5 | 4 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
@@ -40,6 +40,7 @@
 
 | Problem | Rating | Status | Tags | Code |
 | --- | :---: | --- | --- | :---: |
+| [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | `implementation` | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
 | [706B — Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | ✅ Solved | `binary search` `dp` `implementation` | [Code](./solutions/binary-search/706B-Interesting-drink.py) |
 | [1476A — K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | ✅ Solved | `binary search` `constructive algorithms` `greedy` | [Code](./solutions/binary-search/1476A-K-divisible-Sum.py) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
@@ -169,7 +170,7 @@
 | [96A — Football](https://codeforces.com/contest/96/problem/A) | 900 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/96A-Football) |
 | [118A — String Task](https://codeforces.com/contest/118/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/118A-String-Task) |
 | [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
-| [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
+| [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | ⭐ | `implementation` | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
 | [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | — | `implementation` `math` | [Code](./solutions/implementation/268B-Buttons.py) |
 | [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
 | [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/379A-New-Year-Candles.py) |
@@ -216,4 +217,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 09:52 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 09:53 UTC · Unsolved · Attempted · Solved · Need Review</sub>
