@@ -1,24 +1,24 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-02T06:44:17.935Z",
+  "updatedAt": "2027-01-02T09:07:12.185Z",
   "stats": {
-    "total": 64,
-    "solved": 63,
+    "total": 65,
+    "solved": 64,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 4,
     "currentStreak": 10,
-    "solvedToday": 2
+    "solvedToday": 3
   },
   "problems": [
     {
-      "key": "1411B",
-      "contestId": "1411",
+      "key": "1473B",
+      "contestId": "1473",
       "index": "B",
       "isGym": false,
-      "title": "Fair Numbers",
-      "url": "https://codeforces.com/contest/1411/problem/B",
+      "title": "String LCM",
+      "url": "https://codeforces.com/contest/1473/problem/B",
       "rating": 1000,
       "status": "solved",
       "favorite": false,
@@ -26,147 +26,23 @@
       "customCategories": [],
       "tags": [
         "brute force",
-        "number theory"
+        "math",
+        "number theory",
+        "strings"
       ],
-      "githubPath": "solutions/brute-force",
+      "githubPath": "solutions/brute-force/1473B-String-LCM.py",
       "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T06:36:28.295Z",
+      "updatedAt": "2027-01-02T09:07:10.211Z",
       "notes": "",
       "lastSubmission": {
-        "id": "404296755",
-        "language": "Python 3",
-        "memoryConsumedBytes": 102400,
-        "submissionUrl": "https://codeforces.com/contest/1411/submission/404296755",
-        "submittedAt": "2027-01-01T16:01:24.000Z",
-        "timeConsumedMillis": 1328,
+        "id": "404367832",
         "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1438B",
-      "contestId": "1438",
-      "index": "B",
-      "isGym": false,
-      "title": "Valerii Against Everyone",
-      "url": "https://codeforces.com/contest/1438/problem/B",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "constructive algorithms",
-      "customCategories": [],
-      "tags": [
-        "constructive algorithms",
-        "data structures",
-        "greedy",
-        "sortings"
-      ],
-      "githubPath": "solutions/constructive-algorithms",
-      "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T06:32:44.255Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404300533",
+        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "memoryConsumedBytes": 614400,
-        "submissionUrl": "https://codeforces.com/contest/1438/submission/404300533",
-        "submittedAt": "2027-01-01T16:31:54.000Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1373A",
-      "contestId": "1373",
-      "index": "A",
-      "isGym": false,
-      "title": "Donut Shops",
-      "url": "https://codeforces.com/contest/1373/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "greedy",
-      "customCategories": [],
-      "tags": [
-        "greedy",
-        "implementation",
-        "math"
-      ],
-      "githubPath": "solutions/greedy/1373A-Donut-Shops.py",
-      "solvedDate": "2027-01-01",
-      "updatedAt": "2027-01-01T13:40:26.355Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404278293",
-        "language": "Python 3",
+        "timeConsumedMillis": 78,
         "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1373/submission/404278293",
-        "submittedAt": "2027-01-01T13:40:17.423Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1312B",
-      "contestId": "1312",
-      "index": "B",
-      "isGym": false,
-      "title": "Bogosort",
-      "url": "https://codeforces.com/contest/1312/problem/B",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": true,
-      "primaryCategory": "constructive algorithms",
-      "customCategories": [],
-      "tags": [
-        "constructive algorithms",
-        "sortings"
-      ],
-      "githubPath": "solutions/constructive-algorithms/1312B-Bogosort.py",
-      "solvedDate": "2027-01-01",
-      "updatedAt": "2027-01-01T11:41:37.882Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404268120",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1312/submission/404268120",
-        "submittedAt": "2027-01-01T11:41:26.495Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1256A",
-      "contestId": "1256",
-      "index": "A",
-      "isGym": false,
-      "title": "Payment Without Change",
-      "url": "https://codeforces.com/contest/1256/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "math",
-      "customCategories": [],
-      "tags": [
-        "math"
-      ],
-      "githubPath": "solutions/math/1256A-Payment-Without-Change.py",
-      "solvedDate": "2027-01-01",
-      "updatedAt": "2027-01-01T09:47:37.010Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404262046",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1256/submission/404262046",
-        "submittedAt": "2027-01-01T09:47:28.645Z",
-        "timeConsumedMillis": 93,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
+        "submissionUrl": "https://codeforces.com/contest/1473/submission/404367832",
+        "submittedAt": "2027-01-02T09:07:10.201Z"
       }
     },
     {
@@ -186,7 +62,7 @@
       ],
       "githubPath": "solutions/math",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T14:07:06.129Z",
+      "updatedAt": "2027-01-02T06:46:12.263Z",
       "notes": "",
       "lastSubmission": {
         "id": "403785404",
@@ -194,163 +70,6 @@
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1/submission/403785404",
         "submittedAt": "2026-12-27T07:15:36.000Z",
-        "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1359A",
-      "contestId": "1359",
-      "index": "A",
-      "isGym": false,
-      "title": "Berland Poker",
-      "url": "https://codeforces.com/contest/1359/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": true,
-      "primaryCategory": "brute force",
-      "customCategories": [],
-      "tags": [
-        "brute force",
-        "greedy",
-        "math"
-      ],
-      "githubPath": "solutions/brute-force/1359A-Berland-Poker.py",
-      "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T12:01:14.117Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404203697",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1359/submission/404203697",
-        "submittedAt": "2026-12-31T11:58:29.000Z",
-        "timeConsumedMillis": 62,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1182A",
-      "contestId": "1182",
-      "index": "A",
-      "isGym": false,
-      "title": "Filling Shapes",
-      "url": "https://codeforces.com/contest/1182/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "dp",
-      "customCategories": [],
-      "tags": [
-        "dp",
-        "math"
-      ],
-      "githubPath": "solutions/dp/1182A-Filling-Shapes.py",
-      "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:48:32.010Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404203121",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1182/submission/404203121",
-        "submittedAt": "2026-12-31T11:48:24.800Z",
-        "timeConsumedMillis": 46,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1476A",
-      "contestId": "1476",
-      "index": "A",
-      "isGym": false,
-      "title": "K-divisible Sum",
-      "url": "https://codeforces.com/contest/1476/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": true,
-      "primaryCategory": "binary search",
-      "customCategories": [],
-      "tags": [
-        "binary search",
-        "constructive algorithms",
-        "greedy",
-        "math"
-      ],
-      "githubPath": "solutions/binary-search/1476A-K-divisible-Sum.py",
-      "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T11:35:43.258Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404201907",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1476/submission/404201907",
-        "submittedAt": "2026-12-31T11:28:33.000Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1353C",
-      "contestId": "1353",
-      "index": "C",
-      "isGym": false,
-      "title": "Board Moves",
-      "url": "https://codeforces.com/contest/1353/problem/C",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "math",
-      "customCategories": [],
-      "tags": [
-        "math"
-      ],
-      "githubPath": "solutions/math/1353C-Board-Moves.py",
-      "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T10:40:17.965Z",
-      "notes": "",
-      "lastSubmission": {
-        "id": "404198648",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1353/submission/404198648",
-        "submittedAt": "2026-12-31T10:40:10.676Z",
-        "timeConsumedMillis": 78,
-        "verdict": "OK",
-        "verdictLabel": "Accepted"
-      }
-    },
-    {
-      "key": "1342A",
-      "contestId": "1342",
-      "index": "A",
-      "isGym": false,
-      "title": "Road To Zero",
-      "url": "https://codeforces.com/contest/1342/problem/A",
-      "rating": 1000,
-      "status": "solved",
-      "favorite": false,
-      "primaryCategory": "greedy",
-      "customCategories": [],
-      "tags": [
-        "greedy",
-        "math"
-      ],
-      "githubPath": "solutions/greedy/1342A-Road-To-Zero.py",
-      "solvedDate": "2026-12-31",
-      "updatedAt": "2026-12-31T10:00:17.441Z",
-      "notes": "good ques",
-      "lastSubmission": {
-        "id": "404195614",
-        "language": "Python 3",
-        "memoryConsumedBytes": 0,
-        "submissionUrl": "https://codeforces.com/contest/1342/submission/404195614",
-        "submittedAt": "2026-12-31T09:53:06.609Z",
         "timeConsumedMillis": 46,
         "verdict": "OK",
         "verdictLabel": "Accepted"
@@ -375,7 +94,7 @@
       ],
       "githubPath": "binary-search/1996A-Legs",
       "solvedDate": "2026-09-07",
-      "updatedAt": "2026-12-31T09:57:16.422Z",
+      "updatedAt": "2027-01-02T06:44:18.244Z",
       "notes": "",
       "lastSubmission": {
         "id": "389713013",
@@ -405,7 +124,7 @@
       ],
       "githubPath": "implementation/1807A-Plus-or-Minus",
       "solvedDate": "2026-09-09",
-      "updatedAt": "2026-12-31T09:57:16.419Z",
+      "updatedAt": "2027-01-02T06:44:18.240Z",
       "notes": "",
       "lastSubmission": {
         "id": "390121480",
@@ -435,7 +154,7 @@
       ],
       "githubPath": "implementation/1950A-Stair-Peak-or-Neither",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-31T09:57:16.415Z",
+      "updatedAt": "2027-01-02T06:44:18.236Z",
       "notes": "",
       "lastSubmission": {
         "id": "394858457",
@@ -465,7 +184,7 @@
       ],
       "githubPath": "implementation/1669A-Division",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-31T09:57:16.412Z",
+      "updatedAt": "2027-01-02T06:44:18.232Z",
       "notes": "",
       "lastSubmission": {
         "id": "394859341",
@@ -496,7 +215,7 @@
       ],
       "githubPath": "brute-force/4A-Watermelon",
       "solvedDate": "2026-10-17",
-      "updatedAt": "2026-12-31T09:57:16.408Z",
+      "updatedAt": "2027-01-02T06:44:18.228Z",
       "notes": "",
       "lastSubmission": {
         "id": "394862313",
@@ -526,7 +245,7 @@
       ],
       "githubPath": "strings/71A-Way-Too-Long-Words",
       "solvedDate": "2026-11-22",
-      "updatedAt": "2026-12-31T09:57:16.404Z",
+      "updatedAt": "2027-01-02T06:44:18.223Z",
       "notes": "",
       "lastSubmission": {
         "id": "399477604",
@@ -556,7 +275,7 @@
       ],
       "githubPath": "implementation/1030A-In-Search-of-an-Easy-Problem",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-31T09:57:16.401Z",
+      "updatedAt": "2027-01-02T06:44:18.219Z",
       "notes": "",
       "lastSubmission": {
         "id": "400822824",
@@ -586,7 +305,7 @@
       ],
       "githubPath": "implementation/467A-George-and-Accommodation",
       "solvedDate": "2026-12-04",
-      "updatedAt": "2026-12-31T09:57:16.397Z",
+      "updatedAt": "2027-01-02T06:44:18.215Z",
       "notes": "",
       "lastSubmission": {
         "id": "400825422",
@@ -617,7 +336,7 @@
       ],
       "githubPath": "implementation/200B-Drinks",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-31T09:57:16.393Z",
+      "updatedAt": "2027-01-02T06:44:18.211Z",
       "notes": "",
       "lastSubmission": {
         "id": "400904213",
@@ -647,7 +366,7 @@
       ],
       "githubPath": "math/1328A-Divisibility-Problem",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-31T09:57:16.389Z",
+      "updatedAt": "2027-01-02T06:44:18.207Z",
       "notes": "",
       "lastSubmission": {
         "id": "400906388",
@@ -677,7 +396,7 @@
       ],
       "githubPath": "math/1335A-Candies-and-Two-Sisters",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-31T09:57:16.386Z",
+      "updatedAt": "2027-01-02T06:44:18.203Z",
       "notes": "",
       "lastSubmission": {
         "id": "400913855",
@@ -707,7 +426,7 @@
       ],
       "githubPath": "implementation/228A-Is-your-horseshoe-on-the-other-hoof",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-31T09:57:16.382Z",
+      "updatedAt": "2027-01-02T06:44:18.199Z",
       "notes": "",
       "lastSubmission": {
         "id": "400916410",
@@ -738,7 +457,7 @@
       ],
       "githubPath": "greedy/50A-Domino-piling",
       "solvedDate": "2026-12-05",
-      "updatedAt": "2026-12-31T09:57:16.379Z",
+      "updatedAt": "2027-01-02T06:44:18.195Z",
       "notes": "",
       "lastSubmission": {
         "id": "400917597",
@@ -768,7 +487,7 @@
       ],
       "githubPath": "implementation/282A-Bit",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.374Z",
+      "updatedAt": "2027-01-02T06:44:18.190Z",
       "notes": "",
       "lastSubmission": {
         "id": "403411696",
@@ -799,7 +518,7 @@
       ],
       "githubPath": "implementation/112A-Petya-and-Strings",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.371Z",
+      "updatedAt": "2027-01-02T06:44:18.186Z",
       "notes": "",
       "lastSubmission": {
         "id": "403413039",
@@ -831,7 +550,7 @@
       ],
       "githubPath": "brute-force/236A-Boy-or-Girl",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.367Z",
+      "updatedAt": "2027-01-02T06:44:18.182Z",
       "notes": "",
       "lastSubmission": {
         "id": "403439307",
@@ -861,7 +580,7 @@
       ],
       "githubPath": "implementation/266A-Stones-on-the-Table",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.364Z",
+      "updatedAt": "2027-01-02T06:44:18.178Z",
       "notes": "",
       "lastSubmission": {
         "id": "403447809",
@@ -894,7 +613,7 @@
       ],
       "githubPath": "greedy/339A-Helpful-Maths",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.360Z",
+      "updatedAt": "2027-01-02T06:44:18.173Z",
       "notes": "",
       "lastSubmission": {
         "id": "403451449",
@@ -921,11 +640,12 @@
       "customCategories": [],
       "tags": [
         "brute force",
-        "implementation"
+        "implementation",
+        "math"
       ],
       "githubPath": "brute-force/2305A-Quiet-Hour-Alarm",
       "solvedDate": "2026-12-24",
-      "updatedAt": "2026-12-31T09:57:16.356Z",
+      "updatedAt": "2027-01-02T06:44:18.169Z",
       "notes": "",
       "lastSubmission": {
         "id": "403477456",
@@ -960,7 +680,7 @@
       ],
       "githubPath": "combinatorics/2305E-No-Trace",
       "solvedDate": "",
-      "updatedAt": "2026-12-31T09:57:16.353Z",
+      "updatedAt": "2027-01-02T06:44:18.164Z",
       "notes": "",
       "lastSubmission": {
         "id": "403502763",
@@ -991,7 +711,7 @@
       ],
       "githubPath": "implementation/281A-Word-Capitalization",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-31T09:57:16.349Z",
+      "updatedAt": "2027-01-02T06:44:18.160Z",
       "notes": "",
       "lastSubmission": {
         "id": "403568018",
@@ -1021,7 +741,7 @@
       ],
       "githubPath": "math/617A-Elephant",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-31T09:57:16.345Z",
+      "updatedAt": "2027-01-02T06:44:18.152Z",
       "notes": "",
       "lastSubmission": {
         "id": "403594217",
@@ -1052,7 +772,7 @@
       ],
       "githubPath": "greedy/160A-Twins",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-31T09:57:16.341Z",
+      "updatedAt": "2027-01-02T06:44:18.148Z",
       "notes": "",
       "lastSubmission": {
         "id": "403657511",
@@ -1082,7 +802,7 @@
       ],
       "githubPath": "math/318A-Even-Odds",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-31T09:57:16.338Z",
+      "updatedAt": "2027-01-02T06:44:18.144Z",
       "notes": "",
       "lastSubmission": {
         "id": "403667000",
@@ -1112,7 +832,7 @@
       ],
       "githubPath": "implementation/133A-HQ9",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-31T09:57:16.334Z",
+      "updatedAt": "2027-01-02T06:44:18.140Z",
       "notes": "",
       "lastSubmission": {
         "id": "403669981",
@@ -1143,7 +863,7 @@
       ],
       "githubPath": "implementation/96A-Football",
       "solvedDate": "2026-12-26",
-      "updatedAt": "2026-12-31T09:57:16.330Z",
+      "updatedAt": "2027-01-02T06:44:18.136Z",
       "notes": "",
       "lastSubmission": {
         "id": "403671876",
@@ -1175,7 +895,7 @@
       ],
       "githubPath": "greedy/405A-Gravity-Flip",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T09:57:16.326Z",
+      "updatedAt": "2027-01-02T06:44:18.131Z",
       "notes": "",
       "lastSubmission": {
         "id": "403773725",
@@ -1205,7 +925,7 @@
       ],
       "githubPath": "strings/208A-Dubstep",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T09:57:16.323Z",
+      "updatedAt": "2027-01-02T06:44:18.127Z",
       "notes": "",
       "lastSubmission": {
         "id": "403781901",
@@ -1236,7 +956,7 @@
       ],
       "githubPath": "greedy/58A-Chat-room",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T09:57:16.319Z",
+      "updatedAt": "2027-01-02T06:44:18.123Z",
       "notes": "",
       "lastSubmission": {
         "id": "403783641",
@@ -1267,7 +987,7 @@
       ],
       "githubPath": "implementation/131A-cAPS-lOCK",
       "solvedDate": "2026-12-27",
-      "updatedAt": "2026-12-31T09:57:16.312Z",
+      "updatedAt": "2027-01-02T06:44:18.114Z",
       "notes": "",
       "lastSubmission": {
         "id": "403786668",
@@ -1297,7 +1017,7 @@
       ],
       "githubPath": "greedy/337A-Puzzles",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-31T09:57:16.307Z",
+      "updatedAt": "2027-01-02T06:44:18.109Z",
       "notes": "",
       "lastSubmission": {
         "id": "403872647",
@@ -1329,7 +1049,7 @@
       ],
       "githubPath": "greedy/149A-Business-trip",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-31T09:57:16.304Z",
+      "updatedAt": "2027-01-02T06:44:18.105Z",
       "notes": "",
       "lastSubmission": {
         "id": "403874277",
@@ -1359,7 +1079,7 @@
       ],
       "githubPath": "strings/43A-Football",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-31T09:57:16.300Z",
+      "updatedAt": "2027-01-02T06:44:18.101Z",
       "notes": "",
       "lastSubmission": {
         "id": "403885806",
@@ -1390,7 +1110,7 @@
       ],
       "githubPath": "brute-force/122A-Lucky-Division",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-31T09:57:16.296Z",
+      "updatedAt": "2027-01-02T06:44:18.097Z",
       "notes": "",
       "lastSubmission": {
         "id": "403886849",
@@ -1421,7 +1141,7 @@
       ],
       "githubPath": "implementation/69A-Young-Physicist",
       "solvedDate": "2026-12-28",
-      "updatedAt": "2026-12-31T09:57:16.292Z",
+      "updatedAt": "2027-01-02T06:44:18.093Z",
       "notes": "",
       "lastSubmission": {
         "id": "403888102",
@@ -1452,7 +1172,7 @@
       ],
       "githubPath": "implementation/118A-String-Task",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.288Z",
+      "updatedAt": "2027-01-02T06:44:18.089Z",
       "notes": "",
       "lastSubmission": {
         "id": "403970071",
@@ -1483,7 +1203,7 @@
       ],
       "githubPath": "implementation/499B-Lecture",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.285Z",
+      "updatedAt": "2027-01-02T06:44:18.085Z",
       "notes": "",
       "lastSubmission": {
         "id": "403976426",
@@ -1514,7 +1234,7 @@
       ],
       "githubPath": "greedy/230A-Dragons",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.281Z",
+      "updatedAt": "2027-01-02T06:44:18.081Z",
       "notes": "",
       "lastSubmission": {
         "id": "403979395",
@@ -1545,7 +1265,7 @@
       ],
       "githubPath": "brute-force/479A-Expression",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.276Z",
+      "updatedAt": "2027-01-02T06:44:18.076Z",
       "notes": "",
       "lastSubmission": {
         "id": "403984656",
@@ -1575,7 +1295,7 @@
       ],
       "githubPath": "implementation/339B-Xenia-and-Ringroad",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.273Z",
+      "updatedAt": "2027-01-02T06:44:18.072Z",
       "notes": "",
       "lastSubmission": {
         "id": "403985925",
@@ -1606,7 +1326,7 @@
       ],
       "githubPath": "greedy/1374C-Move-Brackets",
       "solvedDate": "2026-12-29",
-      "updatedAt": "2026-12-31T09:57:16.269Z",
+      "updatedAt": "2027-01-02T06:44:18.068Z",
       "notes": "",
       "lastSubmission": {
         "id": "403986852",
@@ -1637,7 +1357,7 @@
       ],
       "githubPath": "brute-force/231A-Team",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.265Z",
+      "updatedAt": "2027-01-02T06:44:18.064Z",
       "notes": "",
       "lastSubmission": {
         "id": "404078183",
@@ -1668,7 +1388,7 @@
       ],
       "githubPath": "implementation/158A-Next-Round",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.262Z",
+      "updatedAt": "2027-01-02T06:44:18.059Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079417",
@@ -1698,7 +1418,7 @@
       ],
       "githubPath": "implementation/791A-Bear-and-Big-Brother",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.257Z",
+      "updatedAt": "2027-01-02T06:44:18.055Z",
       "notes": "",
       "lastSubmission": {
         "id": "404079578",
@@ -1730,7 +1450,7 @@
       ],
       "githubPath": "brute-force/546A-Soldier-and-Bananas",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.254Z",
+      "updatedAt": "2027-01-02T06:44:18.050Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080084",
@@ -1761,7 +1481,7 @@
       ],
       "githubPath": "implementation/59A-Word",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.250Z",
+      "updatedAt": "2027-01-02T06:44:18.046Z",
       "notes": "",
       "lastSubmission": {
         "id": "404080698",
@@ -1791,7 +1511,7 @@
       ],
       "githubPath": "solutions/implementation/977A-Wrong-Subtraction.py",
       "solvedDate": "2026-12-25",
-      "updatedAt": "2026-12-31T09:57:16.246Z",
+      "updatedAt": "2027-01-02T06:44:18.041Z",
       "notes": "",
       "lastSubmission": {
         "id": "404082438",
@@ -1823,7 +1543,7 @@
       ],
       "githubPath": "solutions/binary-search/706B-Interesting-drink.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.242Z",
+      "updatedAt": "2027-01-02T06:44:18.037Z",
       "notes": "",
       "lastSubmission": {
         "id": "404082587",
@@ -1853,7 +1573,7 @@
       ],
       "githubPath": "solutions/implementation/379A-New-Year-Candles.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.238Z",
+      "updatedAt": "2027-01-02T06:44:18.032Z",
       "notes": "",
       "lastSubmission": {
         "id": "404104294",
@@ -1885,7 +1605,7 @@
       ],
       "githubPath": "solutions/dfs-and-similar/500A-New-Year-Transportation.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.234Z",
+      "updatedAt": "2027-01-02T06:44:18.028Z",
       "notes": "",
       "lastSubmission": {
         "id": "404115806",
@@ -1916,7 +1636,7 @@
       ],
       "githubPath": "solutions/implementation/476A-Dreamoon-and-Stairs.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.230Z",
+      "updatedAt": "2027-01-02T06:44:18.024Z",
       "notes": "",
       "lastSubmission": {
         "id": "404117686",
@@ -1946,7 +1666,7 @@
       ],
       "githubPath": "solutions/math/124A-The-number-of-positions.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.223Z",
+      "updatedAt": "2027-01-02T06:44:18.020Z",
       "notes": "",
       "lastSubmission": {
         "id": "404118754",
@@ -1977,7 +1697,7 @@
       ],
       "githubPath": "solutions/implementation/268B-Buttons.py",
       "solvedDate": "2026-12-30",
-      "updatedAt": "2026-12-31T09:57:16.218Z",
+      "updatedAt": "2027-01-02T06:44:18.016Z",
       "notes": "",
       "lastSubmission": {
         "id": "404119709",
@@ -1986,6 +1706,320 @@
         "submissionUrl": "https://codeforces.com/contest/268/submission/404119709",
         "submittedAt": "2026-12-30T10:39:45.320Z",
         "timeConsumedMillis": 124,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1342A",
+      "contestId": "1342",
+      "index": "A",
+      "isGym": false,
+      "title": "Road To Zero",
+      "url": "https://codeforces.com/contest/1342/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "greedy",
+      "customCategories": [],
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "githubPath": "solutions/greedy/1342A-Road-To-Zero.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2027-01-02T06:44:18.011Z",
+      "notes": "good ques",
+      "lastSubmission": {
+        "id": "404195614",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1342/submission/404195614",
+        "submittedAt": "2026-12-31T09:53:06.609Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1353C",
+      "contestId": "1353",
+      "index": "C",
+      "isGym": false,
+      "title": "Board Moves",
+      "url": "https://codeforces.com/contest/1353/problem/C",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "math",
+      "customCategories": [],
+      "tags": [
+        "math"
+      ],
+      "githubPath": "solutions/math/1353C-Board-Moves.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2027-01-02T06:44:18.006Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404198648",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1353/submission/404198648",
+        "submittedAt": "2026-12-31T10:40:10.676Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1476A",
+      "contestId": "1476",
+      "index": "A",
+      "isGym": false,
+      "title": "K-divisible Sum",
+      "url": "https://codeforces.com/contest/1476/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": true,
+      "primaryCategory": "binary search",
+      "customCategories": [],
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "githubPath": "solutions/binary-search/1476A-K-divisible-Sum.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2027-01-02T06:44:18.002Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404201907",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1476/submission/404201907",
+        "submittedAt": "2026-12-31T11:28:33.000Z",
+        "timeConsumedMillis": 78,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1182A",
+      "contestId": "1182",
+      "index": "A",
+      "isGym": false,
+      "title": "Filling Shapes",
+      "url": "https://codeforces.com/contest/1182/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "dp",
+      "customCategories": [],
+      "tags": [
+        "dp",
+        "math"
+      ],
+      "githubPath": "solutions/dp/1182A-Filling-Shapes.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2027-01-02T06:44:17.998Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404203121",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1182/submission/404203121",
+        "submittedAt": "2026-12-31T11:48:24.800Z",
+        "timeConsumedMillis": 46,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1359A",
+      "contestId": "1359",
+      "index": "A",
+      "isGym": false,
+      "title": "Berland Poker",
+      "url": "https://codeforces.com/contest/1359/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": true,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "greedy",
+        "math"
+      ],
+      "githubPath": "solutions/brute-force/1359A-Berland-Poker.py",
+      "solvedDate": "2026-12-31",
+      "updatedAt": "2027-01-02T06:44:17.993Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404203697",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1359/submission/404203697",
+        "submittedAt": "2026-12-31T11:58:29.000Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1256A",
+      "contestId": "1256",
+      "index": "A",
+      "isGym": false,
+      "title": "Payment Without Change",
+      "url": "https://codeforces.com/contest/1256/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "math",
+      "customCategories": [],
+      "tags": [
+        "math"
+      ],
+      "githubPath": "solutions/math/1256A-Payment-Without-Change.py",
+      "solvedDate": "2027-01-01",
+      "updatedAt": "2027-01-02T06:44:17.989Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404262046",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1256/submission/404262046",
+        "submittedAt": "2027-01-01T09:47:28.645Z",
+        "timeConsumedMillis": 93,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1312B",
+      "contestId": "1312",
+      "index": "B",
+      "isGym": false,
+      "title": "Bogosort",
+      "url": "https://codeforces.com/contest/1312/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": true,
+      "primaryCategory": "constructive algorithms",
+      "customCategories": [],
+      "tags": [
+        "constructive algorithms",
+        "sortings"
+      ],
+      "githubPath": "solutions/constructive-algorithms/1312B-Bogosort.py",
+      "solvedDate": "2027-01-01",
+      "updatedAt": "2027-01-02T06:44:17.985Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404268120",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1312/submission/404268120",
+        "submittedAt": "2027-01-01T11:41:26.495Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1373A",
+      "contestId": "1373",
+      "index": "A",
+      "isGym": false,
+      "title": "Donut Shops",
+      "url": "https://codeforces.com/contest/1373/problem/A",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "greedy",
+      "customCategories": [],
+      "tags": [
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "githubPath": "solutions/greedy/1373A-Donut-Shops.py",
+      "solvedDate": "2027-01-01",
+      "updatedAt": "2027-01-02T06:44:17.980Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404278293",
+        "language": "Python 3",
+        "memoryConsumedBytes": 0,
+        "submissionUrl": "https://codeforces.com/contest/1373/submission/404278293",
+        "submittedAt": "2027-01-01T13:40:17.423Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1411B",
+      "contestId": "1411",
+      "index": "B",
+      "isGym": false,
+      "title": "Fair Numbers",
+      "url": "https://codeforces.com/contest/1411/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "number theory"
+      ],
+      "githubPath": "solutions/brute-force",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T06:44:17.973Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404296755",
+        "language": "Python 3",
+        "memoryConsumedBytes": 102400,
+        "submissionUrl": "https://codeforces.com/contest/1411/submission/404296755",
+        "submittedAt": "2027-01-01T16:01:24.000Z",
+        "timeConsumedMillis": 1328,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
+      }
+    },
+    {
+      "key": "1438B",
+      "contestId": "1438",
+      "index": "B",
+      "isGym": false,
+      "title": "Valerii Against Everyone",
+      "url": "https://codeforces.com/contest/1438/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "constructive algorithms",
+      "customCategories": [],
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "githubPath": "solutions/constructive-algorithms",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T06:44:17.967Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404300533",
+        "language": "Python 3",
+        "memoryConsumedBytes": 614400,
+        "submissionUrl": "https://codeforces.com/contest/1438/submission/404300533",
+        "submittedAt": "2027-01-01T16:31:54.000Z",
+        "timeConsumedMillis": 62,
         "verdict": "OK",
         "verdictLabel": "Accepted"
       }
