@@ -1,17 +1,48 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-02T06:32:37.177Z",
+  "updatedAt": "2027-01-02T06:33:27.883Z",
   "stats": {
     "total": 64,
-    "solved": 62,
-    "attempted": 2,
+    "solved": 63,
+    "attempted": 1,
     "review": 0,
     "unsolved": 0,
     "favorites": 4,
     "currentStreak": 10,
-    "solvedToday": 1
+    "solvedToday": 2
   },
   "problems": [
+    {
+      "key": "1411B",
+      "contestId": "1411",
+      "index": "B",
+      "isGym": false,
+      "title": "Fair Numbers",
+      "url": "https://codeforces.com/contest/1411/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "brute force",
+      "customCategories": [],
+      "tags": [
+        "brute force",
+        "number theory"
+      ],
+      "githubPath": "brute-force/1411B-Fair-Numbers",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T06:33:27.876Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404296755",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 1328,
+        "memoryConsumedBytes": 102400,
+        "submissionUrl": "https://codeforces.com/contest/1411/submission/404296755",
+        "submittedAt": "2027-01-01T16:01:24.000Z"
+      }
+    },
     {
       "key": "1438B",
       "contestId": "1438",
@@ -30,39 +61,20 @@
         "greedy",
         "sortings"
       ],
-      "githubPath": "constructive-algorithms/1438B-Valerii-Against-Everyone",
+      "githubPath": "solutions/constructive-algorithms",
       "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T06:32:37.154Z",
+      "updatedAt": "2027-01-02T06:32:44.255Z",
       "notes": "",
       "lastSubmission": {
         "id": "404300533",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 62,
         "memoryConsumedBytes": 614400,
         "submissionUrl": "https://codeforces.com/contest/1438/submission/404300533",
-        "submittedAt": "2027-01-01T16:31:54.000Z"
+        "submittedAt": "2027-01-01T16:31:54.000Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
-    },
-    {
-      "key": "1411B",
-      "contestId": "1411",
-      "index": "B",
-      "isGym": false,
-      "title": "Fair Numbers",
-      "url": "https://codeforces.com/contest/1411/problem/B",
-      "rating": null,
-      "status": "attempted",
-      "favorite": false,
-      "primaryCategory": "uncategorized",
-      "customCategories": [],
-      "tags": [],
-      "githubPath": "uncategorized/1411B-Fair-Numbers",
-      "solvedDate": "",
-      "updatedAt": "2027-01-01T16:41:11.661Z",
-      "notes": "",
-      "lastSubmission": null
     },
     {
       "key": "1373A",
