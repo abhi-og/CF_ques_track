@@ -9,24 +9,24 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 64 | 62 | 2 | 0 | 4 | 1 | 10d |
+| 64 | 63 | 1 | 0 | 4 | 2 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 62 | 62 |
+| 800 – 1199 | 63 | 63 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
-| Unrated | 0 | 1 |
+| Unrated | 0 | 0 |
 
 ## 🕒 Recent Activity
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | — |
-| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | — | 🟡 Attempted | `uncategorized` | — | — |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | — |
+| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Folder](./solutions/constructive-algorithms) |
 | [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
 | [1256A — Payment Without Change](https://codeforces.com/contest/1256/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Code](./solutions/math/1256A-Payment-Without-Change.py) |
@@ -50,7 +50,7 @@
 | Category | Solved | Total |
 | --- | :---: | :---: |
 | `binary search` | 3 | 3 |
-| `brute force` | 8 | 8 |
+| `brute force` | 9 | 9 |
 | `combinatorics` | 0 | 1 |
 | `constructive algorithms` | 2 | 2 |
 | `dfs and similar` | 1 | 1 |
@@ -59,7 +59,6 @@
 | `implementation` | 25 | 25 |
 | `math` | 8 | 8 |
 | `strings` | 3 | 3 |
-| `uncategorized` | 0 | 1 |
 
 <details>
 <summary><strong>binary search</strong> — 3/3 solved</summary>
@@ -73,7 +72,7 @@
 </details>
 
 <details>
-<summary><strong>brute force</strong> — 8/8 solved</summary>
+<summary><strong>brute force</strong> — 9/9 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -84,6 +83,7 @@
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | ⭐ | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | — | `brute force` `number theory` | — |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
 </details>
@@ -103,7 +103,7 @@
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | ⭐ | `constructive algorithms` `sortings` | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
-| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | — | `constructive algorithms` `data structures` `greedy` | — |
+| [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | — | `constructive algorithms` `data structures` `greedy` | [Folder](./solutions/constructive-algorithms) |
 
 </details>
 
@@ -204,15 +204,6 @@
 
 </details>
 
-<details>
-<summary><strong>uncategorized</strong> — 0/1 solved</summary>
-
-| Problem | Rating | Status | Fav | Tags | Code |
-| --- | :---: | --- | :---: | --- | :---: |
-| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | — | 🟡 Attempted | — | — | — |
-
-</details>
-
 ## 📝 Notes
 
 <details>
@@ -223,4 +214,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 06:32 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 06:33 UTC · Unsolved · Attempted · Solved · Need Review</sub>
