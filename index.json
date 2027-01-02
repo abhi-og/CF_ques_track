@@ -1,13 +1,13 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-02T09:52:31.082Z",
+  "updatedAt": "2027-01-02T09:53:39.901Z",
   "stats": {
     "total": 66,
     "solved": 65,
     "attempted": 1,
     "review": 0,
     "unsolved": 0,
-    "favorites": 4,
+    "favorites": 5,
     "currentStreak": 10,
     "solvedToday": 4
   },
@@ -21,7 +21,7 @@
       "url": "https://codeforces.com/contest/1362/problem/A",
       "rating": 1000,
       "status": "solved",
-      "favorite": false,
+      "favorite": true,
       "primaryCategory": "implementation",
       "customCategories": [],
       "tags": [
@@ -29,17 +29,17 @@
       ],
       "githubPath": "solutions/implementation/1362A-Johnny-and-Ancient-Computer.py",
       "solvedDate": "2027-01-02",
-      "updatedAt": "2027-01-02T09:52:29.310Z",
+      "updatedAt": "2027-01-02T09:53:37.866Z",
       "notes": "",
       "lastSubmission": {
         "id": "404371618",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 62,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1362/submission/404371618",
-        "submittedAt": "2027-01-02T09:52:29.303Z"
+        "submittedAt": "2027-01-02T09:52:29.303Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
