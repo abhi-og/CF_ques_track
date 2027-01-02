@@ -1,17 +1,69 @@
 {
   "generatedBy": "CF Vault",
-  "updatedAt": "2027-01-01T13:40:19.301Z",
+  "updatedAt": "2027-01-02T06:32:37.177Z",
   "stats": {
-    "total": 62,
-    "solved": 61,
-    "attempted": 1,
+    "total": 64,
+    "solved": 62,
+    "attempted": 2,
     "review": 0,
     "unsolved": 0,
     "favorites": 4,
-    "currentStreak": 9,
-    "solvedToday": 3
+    "currentStreak": 10,
+    "solvedToday": 1
   },
   "problems": [
+    {
+      "key": "1438B",
+      "contestId": "1438",
+      "index": "B",
+      "isGym": false,
+      "title": "Valerii Against Everyone",
+      "url": "https://codeforces.com/contest/1438/problem/B",
+      "rating": 1000,
+      "status": "solved",
+      "favorite": false,
+      "primaryCategory": "constructive algorithms",
+      "customCategories": [],
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "githubPath": "constructive-algorithms/1438B-Valerii-Against-Everyone",
+      "solvedDate": "2027-01-02",
+      "updatedAt": "2027-01-02T06:32:37.154Z",
+      "notes": "",
+      "lastSubmission": {
+        "id": "404300533",
+        "verdict": "OK",
+        "verdictLabel": "Accepted",
+        "language": "Python 3",
+        "timeConsumedMillis": 62,
+        "memoryConsumedBytes": 614400,
+        "submissionUrl": "https://codeforces.com/contest/1438/submission/404300533",
+        "submittedAt": "2027-01-01T16:31:54.000Z"
+      }
+    },
+    {
+      "key": "1411B",
+      "contestId": "1411",
+      "index": "B",
+      "isGym": false,
+      "title": "Fair Numbers",
+      "url": "https://codeforces.com/contest/1411/problem/B",
+      "rating": null,
+      "status": "attempted",
+      "favorite": false,
+      "primaryCategory": "uncategorized",
+      "customCategories": [],
+      "tags": [],
+      "githubPath": "uncategorized/1411B-Fair-Numbers",
+      "solvedDate": "",
+      "updatedAt": "2027-01-01T16:41:11.661Z",
+      "notes": "",
+      "lastSubmission": null
+    },
     {
       "key": "1373A",
       "contestId": "1373",
@@ -31,17 +83,17 @@
       ],
       "githubPath": "solutions/greedy/1373A-Donut-Shops.py",
       "solvedDate": "2027-01-01",
-      "updatedAt": "2027-01-01T13:40:17.427Z",
+      "updatedAt": "2027-01-01T13:40:26.355Z",
       "notes": "",
       "lastSubmission": {
         "id": "404278293",
-        "verdict": "OK",
-        "verdictLabel": "Accepted",
         "language": "Python 3",
-        "timeConsumedMillis": 62,
         "memoryConsumedBytes": 0,
         "submissionUrl": "https://codeforces.com/contest/1373/submission/404278293",
-        "submittedAt": "2027-01-01T13:40:17.423Z"
+        "submittedAt": "2027-01-01T13:40:17.423Z",
+        "timeConsumedMillis": 62,
+        "verdict": "OK",
+        "verdictLabel": "Accepted"
       }
     },
     {
