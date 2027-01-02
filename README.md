@@ -25,7 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
-| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | — |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | [Folder](./solutions/brute-force) |
 | [1438B — Valerii Against Everyone](https://codeforces.com/contest/1438/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Folder](./solutions/constructive-algorithms) |
 | [1373A — Donut Shops](https://codeforces.com/contest/1373/problem/A) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1373A-Donut-Shops.py) |
 | [1312B — Bogosort](https://codeforces.com/contest/1312/problem/B) | 1000 | ✅ Solved | `constructive algorithms` | Python 3 | [Code](./solutions/constructive-algorithms/1312B-Bogosort.py) |
@@ -83,7 +83,7 @@
 | [546A — Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | ✅ Solved | — | `brute force` `implementation` `math` | [Folder](./brute-force/546A-Soldier-and-Bananas) |
 | [122A — Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./brute-force/122A-Lucky-Division) |
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | ⭐ | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
-| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | — | `brute force` `number theory` | — |
+| [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./solutions/brute-force) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
 </details>
@@ -214,4 +214,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 06:33 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 06:38 UTC · Unsolved · Attempted · Solved · Need Review</sub>
