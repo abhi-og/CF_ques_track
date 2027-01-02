@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 65 | 64 | 1 | 0 | 4 | 3 | 10d |
+| 66 | 65 | 1 | 0 | 4 | 4 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 64 | 64 |
+| 800 – 1199 | 65 | 65 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
 | [1473B — String LCM](https://codeforces.com/contest/1473/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1473B-String-LCM.py) |
 | [1A — Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | ✅ Solved | `math` | Python 3 | [Folder](./solutions/math) |
 | [1996A — Legs](https://codeforces.com/contest/1996/problem/A) | 800 | ✅ Solved | `binary search` | Python 3 | [Folder](./binary-search/1996A-Legs) |
@@ -34,7 +35,6 @@
 | [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 | [71A — Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | ✅ Solved | `strings` | PyPy 3-64 | [Folder](./strings/71A-Way-Too-Long-Words) |
 | [1030A — In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/1030A-In-Search-of-an-Easy-Problem) |
-| [467A — George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | ✅ Solved | `implementation` | PyPy 3-64 | [Folder](./implementation/467A-George-and-Accommodation) |
 
 ## ⭐ Favourite Questions
 
@@ -56,7 +56,7 @@
 | `dfs and similar` | 1 | 1 |
 | `dp` | 1 | 1 |
 | `greedy` | 11 | 11 |
-| `implementation` | 25 | 25 |
+| `implementation` | 26 | 26 |
 | `math` | 8 | 8 |
 | `strings` | 3 | 3 |
 
@@ -146,7 +146,7 @@
 </details>
 
 <details>
-<summary><strong>implementation</strong> — 25/25 solved</summary>
+<summary><strong>implementation</strong> — 26/26 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -169,6 +169,7 @@
 | [96A — Football](https://codeforces.com/contest/96/problem/A) | 900 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/96A-Football) |
 | [118A — String Task](https://codeforces.com/contest/118/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/118A-String-Task) |
 | [131A — cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | ✅ Solved | — | `implementation` `strings` | [Folder](./implementation/131A-cAPS-lOCK) |
+| [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
 | [268B — Buttons](https://codeforces.com/contest/268/problem/B) | 1000 | ✅ Solved | — | `implementation` `math` | [Code](./solutions/implementation/268B-Buttons.py) |
 | [339B — Xenia and Ringroad](https://codeforces.com/contest/339/problem/B) | 1000 | ✅ Solved | — | `implementation` | [Folder](./implementation/339B-Xenia-and-Ringroad) |
 | [379A — New Year Candles](https://codeforces.com/contest/379/problem/A) | 1000 | ✅ Solved | — | `implementation` | [Code](./solutions/implementation/379A-New-Year-Candles.py) |
@@ -215,4 +216,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 09:07 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 09:52 UTC · Unsolved · Attempted · Solved · Need Review</sub>
