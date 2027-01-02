@@ -9,13 +9,13 @@
 
 | Total | Solved | Attempted | Review | ★ Favourites | Today | Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 68 | 67 | 1 | 0 | 6 | 6 | 10d |
+| 69 | 68 | 1 | 0 | 6 | 7 | 10d |
 
 ## 🎯 Difficulty Breakdown
 
 | Rating Range | Solved | Total |
 | --- | :---: | :---: |
-| 800 – 1199 | 67 | 67 |
+| 800 – 1199 | 68 | 68 |
 | 1200 – 1599 | 0 | 1 |
 | 1600 – 1999 | 0 | 0 |
 | 2000+ | 0 | 0 |
@@ -25,6 +25,7 @@
 
 | Problem | Rating | Status | Category | Language | Code |
 | --- | :---: | --- | --- | --- | :---: |
+| [1490B — Balanced Remainders](https://codeforces.com/contest/1490/problem/B) | 1000 | ✅ Solved | `brute force` | Python 3 | [Code](./solutions/brute-force/1490B-Balanced-Remainders.py) |
 | [1469B — Red and Blue](https://codeforces.com/contest/1469/problem/B) | 1000 | ✅ Solved | `dp` | Python 3 | [Code](./solutions/dp/1469B-Red-and-Blue.py) |
 | [1447B — Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | ✅ Solved | `greedy` | Python 3 | [Code](./solutions/greedy/1447B-Numbers-Box.py) |
 | [1362A — Johnny and Ancient Computer](https://codeforces.com/contest/1362/problem/A) | 1000 | ✅ Solved | `implementation` | Python 3 | [Code](./solutions/implementation/1362A-Johnny-and-Ancient-Computer.py) |
@@ -34,7 +35,6 @@
 | [1807A — Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1807A-Plus-or-Minus) |
 | [1950A — Stair, Peak, or Neither?](https://codeforces.com/contest/1950/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1950A-Stair-Peak-or-Neither) |
 | [1669A — Division?](https://codeforces.com/contest/1669/problem/A) | 800 | ✅ Solved | `implementation` | Python 3 | [Folder](./implementation/1669A-Division) |
-| [4A — Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | ✅ Solved | `brute force` | Python 3 | [Folder](./brute-force/4A-Watermelon) |
 
 ## ⭐ Favourite Questions
 
@@ -52,7 +52,7 @@
 | Category | Solved | Total |
 | --- | :---: | :---: |
 | `binary search` | 3 | 3 |
-| `brute force` | 10 | 10 |
+| `brute force` | 11 | 11 |
 | `combinatorics` | 0 | 1 |
 | `constructive algorithms` | 2 | 2 |
 | `dfs and similar` | 1 | 1 |
@@ -74,7 +74,7 @@
 </details>
 
 <details>
-<summary><strong>brute force</strong> — 10/10 solved</summary>
+<summary><strong>brute force</strong> — 11/11 solved</summary>
 
 | Problem | Rating | Status | Fav | Tags | Code |
 | --- | :---: | --- | :---: | --- | :---: |
@@ -87,6 +87,7 @@
 | [1359A — Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | ✅ Solved | ⭐ | `brute force` `greedy` `math` | [Code](./solutions/brute-force/1359A-Berland-Poker.py) |
 | [1411B — Fair Numbers](https://codeforces.com/contest/1411/problem/B) | 1000 | ✅ Solved | — | `brute force` `number theory` | [Folder](./solutions/brute-force) |
 | [1473B — String LCM](https://codeforces.com/contest/1473/problem/B) | 1000 | ✅ Solved | — | `brute force` `math` `number theory` | [Code](./solutions/brute-force/1473B-String-LCM.py) |
+| [1490B — Balanced Remainders](https://codeforces.com/contest/1490/problem/B) | 1000 | ✅ Solved | — | `brute force` `constructive algorithms` `math` | [Code](./solutions/brute-force/1490B-Balanced-Remainders.py) |
 | [479A — Expression](https://codeforces.com/contest/479/problem/A) | 1000 | ✅ Solved | — | `brute force` `math` | [Folder](./brute-force/479A-Expression) |
 
 </details>
@@ -220,4 +221,4 @@
 </details>
 
 ---
-<sub>Last synced: 2027-01-02 10:58 UTC · Unsolved · Attempted · Solved · Need Review</sub>
+<sub>Last synced: 2027-01-02 11:07 UTC · Unsolved · Attempted · Solved · Need Review</sub>
